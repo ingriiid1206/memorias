@@ -56,6 +56,7 @@ const MEMORIAL_DATA = {
     { year: '2024', members: ['nicolly'], img: F_N + 'ftssalatematica.jpeg', title: 'Registros da Sala Temática', desc: 'Lembranças das apresentações culturais na sala.' },
     { year: '2024', members: ['nicolly'], img: F_N + 'projetocomchico (1).jpeg', title: 'Projeto com Chico (Parte I)', desc: 'Desenvolvimento e apresentação de projeto com o professor Chico.' },
     { year: '2024', members: ['nicolly'], img: F_N + 'projetocomchico2.jpeg', title: 'Projeto com Chico (Parte II)', desc: 'Mais um registro do trabalho apresentado com Chico.' },
+    { year: '2024', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/turmacomchicoprofessoramado.jpeg', title: 'Turma com o professor Chico', desc: 'Registro especial com o querido professor Chico.' },
 
     // 2025
     { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/reuniaopreparacaofeisa.jpeg', title: ', Runião de preparação para a º ano', desc: 'A turma reunida e amadurecida no terceiro ano do curso.' },
@@ -114,7 +115,27 @@ const MEMORIAL_DATA = {
     { year: '2026', members: ['nicolly'], img: F_N + 'nicollyepadrinhoformasturafotoshomenagem.jpeg', title: 'Nicolly e padrinho na formatura', desc: 'Homenagem especial na formatura.' },
     { year: '2026', members: ['nicolly'], img: F_N + 'nicollyformaturameninasmulheresmil.jpeg', title: 'Nicolly com as meninas do Mulheres Mil', desc: 'Encontro emocionante na formatura.' },
     { year: '2026', members: ['nicolly'], img: F_N + 'nicollyeodetteformatura.jpeg', title: 'Nicolly e Odette na formatura', desc: 'Abraço de gratidão e despedida na formatura.' },
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: F_N + 'fotodaturma2026formaturasabrina.JPG', title: 'Formatura 2026 • Turma reunida', desc: 'Registro especial da formatura de 2026 ao lado de Sabrina e da turma.' }
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: F_N + 'fotodaturma2026formaturasabrina.JPG', title: 'Formatura 2026 • Turma reunida', desc: 'Registro especial da formatura de 2026 ao lado de Sabrina e da turma.' },
+    { year: '2026', members: ['paula', 'ingrid'], img: 'img/mouraeingridmedalhistaespanhol.jpeg', title: 'Medalhistas na Olimpíada de Espanhol', desc: 'Paula Moura e Ingrid Beatriz comemorando a medalha na Olimpíada de Espanhol.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/turmaesoerandohelenaauladeespanhol.jpeg', title: 'Esperando a aula de Espanhol', desc: 'A turma reunida aguardando a professora Helena na aula de Espanhol.' },
+    { year: '2026', members: ['ingrid'], img: 'img/ingrideranilisonsaojoaodolindauraestagio.JPG', title: 'São João na Escola Lindaura Silva', desc: 'Ingrid e Ranielison no São João durante o estágio.' },
+    { year: '2026', members: ['ingrid'], img: 'img/ingridfotoespontaneaformatura.jpeg', title: 'Ingrid espontânea na formatura', desc: 'Sorriso espontâneo no dia da formatura.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/lanhouseinforro.jpeg', title: 'Lan house do Inforró', desc: 'Mais um registro divertido da barraca de São João.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/lanhouseinforro (1).jpeg', title: 'Bastidores da lan house do Inforró', desc: 'Alegria da turma no Inforró.' },
+    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/obrestadualfimdaapresentacaocampea.jpeg', title: 'Fim da apresentação campeã na OBR', desc: 'Emoção após a apresentação que garantiu o 1º lugar estadual.' },
+    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/obrnoifatetardedanoite.jpeg', title: 'OBR no IF até tarde da noite', desc: 'Dedicação intensa nos laboratórios preparando os robôs.' },
+    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/preparacaodaobratetardenoif.jpeg', title: 'Preparação da OBR no IF', desc: 'Ajustes finais antes da competição estadual.' },
+    { year: '2026', members: ['rafaella'], img: 'img/rafaellainiciandoroborainha.jpeg', title: 'Iniciando o robô Rainha', desc: 'Rafaella nos primeiros passos da montagem do robô Rainha.' },
+    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeroborainhanocarro.jpeg', title: 'Rafaella e o robô Rainha no carro', desc: 'Levando o robô Rainha para competir.' },
+    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (1).jpeg', title: 'Rafaella e o robô Rainha (2)', desc: 'Mais um registro da viagem com o robô Rainha.' },
+    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (2).jpeg', title: 'Rafaella e o robô Rainha (3)', desc: 'Bastidores da equipe no trajeto da competição.' },
+    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (3).jpeg', title: 'Rafaella e o robô Rainha (4)', desc: 'Cuidando de cada detalhe do robô no caminho.' },
+    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (4).jpeg', title: 'Rafaella e o robô Rainha (5)', desc: 'Rumo à competição com o robô Rainha.' },
+    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/robocupeequipealicemirim.jpeg', title: 'RoboCup & equipe Alice Mirim', desc: 'Encontro e parceria na RoboCup em João Pessoa.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.41.58.jpeg', title: 'Memórias de 2026 (1)', desc: 'Registro especial da reta final no IFRN.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.41.58 (1).jpeg', title: 'Memórias de 2026 (2)', desc: 'Mais uma lembrança juntas em 2026.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.41.58 (2).jpeg', title: 'Memórias de 2026 (3)', desc: 'Momento especial do último ano.' },
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.42.04.jpeg', title: 'Memórias de 2026 (4)', desc: 'Recordação de 2026 no Campus Apodi.' }
   ],
 
   videos: [
