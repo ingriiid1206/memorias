@@ -1,0 +1,480 @@
+/* ==========================================================================
+   tema-pastel.css — carregar DEPOIS do style.css
+   Paleta pastel + elementos de informática + PNGs (polaroid, selo, tv, filme)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500..700&family=Space+Mono:wght@400;700&family=DM+Sans:opsz,wght@9..40,400..700&family=Caveat:wght@500;700&display=swap');
+
+:root {
+  --font-title: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+  --font-display: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-type: 'Space Mono', 'Courier New', monospace;
+  --rosa: #F9BCD0;
+  --azul: #A9D9E8;
+  --limao: #C2D984;
+  --lavanda: #A9B4EE;
+  --laranja: #F26B3A;
+  --manteiga: #FFE48A;
+  --tinta: #1D1A24;
+  --texto-destaque: #4F46B8;
+
+  --paper: #FFFFFF;
+  --paper-white: #FFFFFF;
+  --paper-grid: #FFFFFF;
+  --ink: var(--tinta);
+  --ink-soft: #4A4654;
+  --highlight: var(--rosa);
+  --postit: var(--manteiga);
+  --bg-dark: var(--tinta);
+  --border-subtle: #E3E0EA;
+  --ifrn-green-soft: var(--limao);
+  --hard-shadow: 3px 3px 0 var(--tinta);
+
+  --cursor-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28'%3E%3Cpath d='M3 2v21l5.5-5 4 8.5 3.5-1.7-4-8.3 7.5-.5z' fill='white' stroke='%231D1A24' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+body::before {
+  opacity: 0.1;
+}
+
+.handnote,
+.hero-tagline,
+.brand__text small,
+.form-feedback,
+.letter-signatures,
+.filter-group__label,
+.exp-card__meta,
+.trip-detail-meta,
+.stat-card__number {
+  color: var(--texto-destaque);
+}
+
+.btn--primary {
+  background: var(--laranja);
+  color: var(--tinta);
+}
+
+.btn--primary:hover {
+  background: var(--manteiga);
+}
+
+.btn--ghost-dark {
+  color: var(--tinta);
+}
+
+.btn--ghost-dark:hover {
+  background: var(--limao);
+}
+
+.nav-link.active {
+  background: var(--rosa);
+}
+
+.year-tab.is-active {
+  background: var(--rosa);
+  color: var(--tinta);
+}
+
+.exp-tab.is-active {
+  background: var(--azul);
+  color: var(--tinta);
+}
+
+.filter-btn.is-active {
+  background: var(--lavanda);
+  color: var(--tinta);
+}
+
+.carousel-dot.is-active {
+  background: var(--laranja);
+}
+
+.audio-btn:hover,
+.audio-btn.is-playing {
+  background: var(--limao);
+  color: var(--tinta);
+}
+
+.ba-handle {
+  background: var(--laranja);
+  color: var(--tinta);
+}
+
+.ba-range {
+  accent-color: var(--laranja);
+}
+
+.timeline-marker {
+  border-color: var(--tinta);
+  color: var(--tinta);
+  background: var(--manteiga);
+}
+
+.timeline-card:not(.timeline-card--split)::before {
+  background: var(--lavanda);
+}
+
+.section--light,
+.hero-section {
+  background-color: #FFFFFF;
+}
+
+.section--tinted,
+.section--grid {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(rgba(29, 26, 36, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 26, 36, 0.07) 1px, transparent 1px);
+}
+
+.section--stripes {
+  background-color: #E6F4FA;
+  background-image: repeating-linear-gradient(90deg, #CFEAF3 0 22px, #E6F4FA 22px 44px);
+}
+
+.section--farewell {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--lavanda) 100%);
+}
+
+.stats-section {
+  background-color: var(--azul);
+  background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0 22px, transparent 22px 44px);
+}
+
+.marquee {
+  background: var(--limao);
+  color: var(--tinta);
+}
+
+.marquee__item::after {
+  color: var(--laranja);
+}
+
+.conv-label--ifrn {
+  fill: var(--limao);
+}
+
+.hero-eyebrow {
+  background: var(--limao);
+}
+
+.section--light::before,
+.section--tinted::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 18px;
+  background: conic-gradient(var(--limao) 25%, #FFF 0 50%, var(--limao) 0 75%, #FFF 0) 0 0 / 36px 36px;
+}
+
+.section-kicker {
+  background: var(--manteiga);
+  border: 2px solid var(--tinta);
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  rotate: 0deg;
+}
+
+.section-kicker::before {
+  content: "~/";
+  opacity: 0.6;
+}
+
+.section-title::after {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.65em;
+  margin-left: 0.15em;
+  vertical-align: -0.05em;
+  background: var(--cursor-svg) center / contain no-repeat;
+  rotate: -6deg;
+}
+
+.year-carousel {
+  padding-top: 3.4rem;
+}
+
+.year-carousel::before {
+  content: "● ● ●   linha-do-tempo.exe";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0.35rem 0.9rem;
+  background: var(--lavanda);
+  border-bottom: 2px solid var(--tinta);
+  font-family: var(--font-type);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.year-carousel__tabs {
+  margin: 0 0 1.25rem;
+}
+
+.cursor-tag {
+  position: absolute;
+  z-index: 6;
+  left: var(--x);
+  top: var(--y);
+  margin-left: 14px;
+  padding: 0.12rem 0.7rem;
+  border-radius: 0 12px 12px 12px;
+  background: var(--c);
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  pointer-events: none;
+  animation: cursor-drift 4.5s ease-in-out infinite alternate;
+  animation-delay: var(--d, 0s);
+}
+
+.cursor-tag::before {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: -9px;
+  width: 22px;
+  height: 26px;
+  background: var(--cursor-svg) center / contain no-repeat;
+}
+
+@keyframes cursor-drift {
+  to {
+    translate: 12px -16px;
+  }
+}
+
+.member-card::before {
+  top: 10px;
+  left: 50%;
+  right: auto;
+  width: 56px;
+  height: 12px;
+  background: var(--tinta);
+  border-radius: 99px;
+  -webkit-mask: none;
+  mask: none;
+  rotate: 0deg;
+  translate: -50% 0;
+}
+
+.member-card::after {
+  content: "";
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: -38px;
+  width: 14px;
+  height: 52px;
+  background: var(--sig);
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.member-card__front,
+.member-card__back {
+  border-radius: 18px;
+}
+
+/* ===== Correções ===== */
+.hero-section {
+  padding-bottom: 190px;
+}
+
+.hero-ribbons {
+  top: auto;
+  bottom: 0;
+  height: 150px;
+}
+
+.conv-path {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+}
+
+.convergence-visual.is-visible .conv-path {
+  stroke-dashoffset: 0;
+}
+
+.ba-slider__frame {
+  background: repeating-linear-gradient(45deg, var(--azul) 0 14px, #FFFFFF 14px 28px);
+}
+
+.ba-slider__before-wrap {
+  background: repeating-linear-gradient(-45deg, var(--rosa) 0 14px, #FFFFFF 14px 28px);
+}
+
+.ba-slider__img.is-missing {
+  visibility: hidden;
+}
+
+/* ===== Tipografia ===== */
+h1,
+h2,
+h3,
+h4,
+.brand__text strong,
+.stat-card__number,
+.footer-title {
+  font-family: var(--font-title);
+}
+
+.hero-title {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.hero-title .hl {
+  font-weight: 700;
+}
+
+.section-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.member-card__body h3,
+.member-card__back h3,
+.timeline-card h3,
+.exp-card h3,
+.dream-card h4 {
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   PNGs: polaroid, selo, tv, filme
+   ========================================================================== */
+
+/* Polaroid: a foto fica atrás da moldura PNG */
+.photo-slot {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  overflow: visible;
+}
+
+.photo-slot__ph {
+  position: absolute;
+  inset: 8% 8% 22%;
+  width: auto;
+  height: auto;
+}
+
+.photo-slot__media {
+  position: absolute;
+  inset: 8% 8% 22%;
+  width: 84%;
+  height: 70%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.photo-slot__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+  filter: drop-shadow(3px 3px 0 rgba(29, 26, 36, .35));
+}
+
+/* Selo */
+.selo {
+  position: absolute;
+  right: -2%;
+  top: -8%;
+  width: clamp(80px, 14vw, 130px);
+  z-index: 5;
+  rotate: 12deg;
+  pointer-events: none;
+}
+
+.selo--carta {
+  right: 1rem;
+  top: 1rem;
+  width: 90px;
+}
+
+.letter-paper {
+  position: relative;
+}
+
+/* TV (vídeos). AJUSTE --tv-* conforme a tela do tv.png */
+.video-card {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.video-card__body {
+  text-align: center;
+}
+
+.tv {
+  --tv-top: 12%;
+  --tv-right: 14%;
+  --tv-bottom: 22%;
+  --tv-left: 8%;
+  position: relative;
+  aspect-ratio: 4 / 3;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.tv video {
+  position: absolute;
+  top: var(--tv-top);
+  right: var(--tv-right);
+  bottom: var(--tv-bottom);
+  left: var(--tv-left);
+  width: auto;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.tv__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Filme (carrossel). AJUSTE a altura conforme o filme.png */
+.year-carousel__track {
+  position: relative;
+  padding-block: 34px;
+}
+
+.year-carousel__track::before,
+.year-carousel__track::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 34px;
+  background: url("../img/filme.png") repeat-x center / auto 100%;
+  pointer-events: none;
+}
+
+.year-carousel__track::before {
+  top: 0;
+}
+
+.year-carousel__track::after {
+  bottom: 0;
+}

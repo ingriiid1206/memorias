@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F1F4EA">
+  <meta name="description"
+    content="Memorial Digital: Nossa História no IFRN – Campus Apodi (2023–2026). Cápsula do tempo de Rafaella Dias, Paula Nicolly, Nicolly Eduarda e Ingrid Beatriz.">
+  <title>Memorial Digital: Nossa História no IFRN | Campus Apodi (2023–2026)</title>
+
+  <!-- Fontes: Bricolage Grotesque (títulos), Newsreader (texto), Caveat (letra de mão), Special Elite (carimbos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Caveat:wght@500;700&family=Special+Elite&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tema-pastel.css">
+  <link rel="stylesheet" href="css/extras.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Barra de progresso de leitura (fita colorida no topo) -->
+  <div id="reading-progress" class="reading-progress" role="progressbar" aria-label="Progresso de leitura da página"
+    aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span class="reading-progress__bar" id="reading-progress-bar"></span>
+  </div>
+
+  <!-- Cabeçalho fixo -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Voltar ao início do Memorial Digital IFRN">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__dot brand__dot--conceicao"></span>
+          <span class="brand__dot brand__dot--lindaura"></span>
+          <span class="brand__dot brand__dot--gerson-a"></span>
+          <span class="brand__dot brand__dot--gerson-b"></span>
+        </span>
+        <span class="brand__text">
+          <strong>Memorial IFRN</strong>
+          <small>Campus Apodi • 2023–2026</small>
+        </span>
+      </a>
+
+      <!-- Trilha sonora opcional (começa muda) -->
+      <div class="audio-control" aria-label="Controle de trilha sonora">
+        <video id="bg-audio" class="sr-only" loop preload="metadata" muted playsinline aria-hidden="true">
+          <source src="audio/trilha.mp4" type="video/mp4">
+          <source src="audio/trilha.mp4" type="audio/mp4">
+          <source src="audio/trilha-sonora.mp3" type="audio/mpeg">
+        </video>
+        <button type="button" id="audio-toggle" class="audio-btn" aria-pressed="false"
+          aria-label="Reproduzir trilha sonora ambiente (inicia silenciada)" title="Trilha sonora">
+          <span class="audio-btn__icon" aria-hidden="true">🔇</span>
+          <span class="audio-btn__label">Trilha</span>
+        </button>
+      </div>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Abrir menu de navegação">
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#hero">Início</a></li>
+          <li><a class="nav-link" href="#quem-somos">Quem Somos</a></li>
+          <li><a class="nav-link" href="#linha-do-tempo">Linha do Tempo</a></li>
+          <li><a class="nav-link" href="#galeria">Galeria</a></li>
+          <li><a class="nav-link" href="#vivencias">Vivências</a></li>
+          <li><a class="nav-link" href="#viagens">Viagens</a></li>
+          <li><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="nav-link" href="#despedida">Despedida</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+
+    <!-- =========================================================
+         HERO: a caixa de memórias
+         ========================================================= -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-paths-bg"></div>
+
+        <!-- Quatro fitas (uma por escola) que se desenham e se juntam na fita verde do IFRN -->
+        <svg class="hero-ribbons" viewBox="0 530 1200 250" preserveAspectRatio="none" focusable="false">
+          <path class="ribbon ribbon--conceicao" pathLength="1" style="--i:0"
+            d="M -20 560 C 250 560, 430 700, 700 720" />
+          <path class="ribbon ribbon--lindaura" pathLength="1" style="--i:1"
+            d="M -20 620 C 250 620, 430 710, 700 720" />
+          <path class="ribbon ribbon--gerson" pathLength="1" style="--i:2" d="M -20 680 C 250 690, 430 720, 700 720" />
+          <path class="ribbon ribbon--gerson-alt" pathLength="1" style="--i:3"
+            d="M -20 740 C 250 750, 430 730, 700 720" />
+          <path class="ribbon ribbon--ifrn" pathLength="1" style="--i:5" d="M 700 720 L 1240 720" />
+        </svg>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            IFRN – Campus Apodi • Técnico Integrado em
+            <span id="course-name">Informática</span>
+          </p>
+
+          <h1 id="hero-title" class="hero-title">Memorial Digital: Nossa História no IFRN</h1>
+
+          <p class="hero-tagline"><span class="hl">Quatro caminhos, uma só história</span></p>
+
+          <p class="hero-description">
+            “O mundo inteiro cabe aqui dentro...” <br>
+            Tudo o que fomos, sonhamos e conquistamos cabe neste registro: <strong>a cápsula do tempo de Rafaella Dias,
+              Paula Nicolly, Nicolly Eduarda e Ingrid Beatriz.</strong> Do sonho que nasceu no 9º ano, em 2022, aos
+            capítulos que vivemos juntas no IFRN entre <strong>2023</strong> e <strong>2026</strong>.
+          </p>
+
+          <ul class="hero-signatures" aria-label="Escolas de origem e cor de união">
+            <li class="sig-pill sig-pill--conceicao"><span class="sig-pill__dot" aria-hidden="true"></span>Rafaella •
+              CNSC</li>
+            <li class="sig-pill sig-pill--lindaura"><span class="sig-pill__dot" aria-hidden="true"></span>Paula •
+              Lindaura Silva</li>
+            <li class="sig-pill sig-pill--gerson"><span class="sig-pill__dot" aria-hidden="true"></span>Nicolly • Gerson
+              Lopes</li>
+            <li class="sig-pill sig-pill--gerson-alt"><span class="sig-pill__dot" aria-hidden="true"></span>Ingrid •
+              Gerson Lopes</li>
+            <li class="sig-pill sig-pill--ifrn"><span class="sig-pill__dot" aria-hidden="true"></span>União • IFRN
+              (2023–2026)</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#quem-somos" class="btn btn--primary">Conhecer os 4 caminhos</a>
+            <a href="#linha-do-tempo" class="btn btn--ghost">Explorar a linha do tempo</a>
+          </div>
+
+          <p class="handnote">Arraste as fotos que saem da caixa!</p>
+        </div>
+
+        <!-- Caixa de memórias. As polaroids usam molduras PNG (img/polaroid.png). -->
+        <div class="memory-box" role="group" aria-label="Caixa de memórias com fotos do grupo">
+          <div class="memory-box__lid" aria-hidden="true"></div>
+          <div class="memory-box__back" aria-hidden="true"></div>
+
+          <div class="memory-box__items">
+            <figure class="memory-box__item draggable" style="--left:2%; --top:6%; --w:40%; --r:-8deg; --i:0">
+              <span class="tape tape--top tape--conceicao"></span>
+              <span class="photo-slot photo-slot--polaroid">
+                <img class="photo-slot__media" src="img/psicina2025.jpeg" alt="Turma de Informática reunida no terceiro ano em 2025">
+                <img class="photo-slot__frame" src="img/polaroid.png" alt="">
+              </span>
+            </figure>
+
+            <figure class="memory-box__item draggable" style="--left:30%; --top:-6%; --w:40%; --r:4deg; --i:1">
+              <span class="tape tape--top tape--lindaura"></span>
+              <span class="photo-slot photo-slot--polaroid">
+                <img class="photo-slot__media" src="img/meninasejv.JPG" >
+                <img class="photo-slot__frame" src="img/polaroid.png" alt="">
+              </span>
+            </figure>
+
+            <figure class="memory-box__item draggable" style="--left:57%; --top:8%; --w:40%; --r:9deg; --i:2">
+              <span class="tape tape--top tape--gerson"></span>
+              <span class="photo-slot photo-slot--polaroid">
+                <img class="photo-slot__media" src="img/boloturma2025.jpeg" alt="Turma reunida no terceiro ano em 2025">
+                <img class="photo-slot__frame" src="img/polaroid.png" alt="">
+              </span>
+            </figure>
+
+            <figure class="memory-box__item draggable" style="--left:34%; --top:22%; --w:38%; --r:-4deg; --i:3">
+              <span class="tape tape--top tape--ifrn"></span>
+              <span class="photo-slot photo-slot--polaroid">
+                <img class="photo-slot__media" src="img/rafaelafageingrid.JPG" alt="Rafaella, Nicolly Fagundes e Ingrid reunidas no IFRN">
+                <img class="photo-slot__frame" src="img/polaroid.png" alt="">
+              </span>
+            </figure>
+          </div>
+
+          <div class="memory-box__front" aria-hidden="true">
+            <span class="memory-box__label">2022 → 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de texto em movimento (o script.js clona os itens para o loop ficar contínuo) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">quatro caminhos</span>
+        <span class="marquee__item">uma só história</span>
+        <span class="marquee__item">IFRN Campus Apodi</span>
+        <span class="marquee__item">2023 → 2026</span>
+        <span class="marquee__item">verde que une</span>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         QUEM SOMOS: cartões gerados pelo script.js (dados em MEMORIAL_DATA.members)
+         ========================================================= -->
+    <section id="quem-somos" class="section section--light" aria-labelledby="quem-somos-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">2022 • As origens</span>
+          <h2 id="quem-somos-title" class="section-title">Quem Somos: Quatro Caminhos</h2>
+          <p class="section-subtitle">
+            Antes de vestirmos a mesma farda, cada uma trilhou o 9º ano e o Exame de Seleção em sua escola.
+            Passe o mouse ou toque em um cartão para virar e ler cada história.
+          </p>
+        </header>
+
+        <div id="members-grid" class="members-grid" aria-live="polite">
+          <noscript>
+            <p>Ative o JavaScript para ver os cartões das integrantes.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONVERGÊNCIA DAS TRILHAS (2022 → 2023)
+         ========================================================= -->
+    <section id="convergencia" class="convergence-section" aria-labelledby="convergencia-title">
+      <div class="container">
+        <div class="convergence-header">
+          <h2 id="convergencia-title" class="convergence-title">
+            De três escolas e quatro caminhos para uma única jornada verde
+          </h2>
+          <p class="convergence-text">
+            Em 2022, Rafaella veio do Colégio Nossa Senhora da Conceição, Paula da Escola Lindaura Silva, e
+            Nicolly e Ingrid já dividiam a mesma sala na Escola Gerson Lopes. Ao rolar a página, os quatro
+            caminhos se encontram no IFRN – Campus Apodi e viram uma só história.
+          </p>
+        </div>
+
+        <div class="convergence-visual" id="convergence-visual">
+          <svg class="convergence-svg" viewBox="0 0 900 280" role="img"
+            aria-label="Ilustração das quatro trilhas de três escolas em 2022 convergindo para a linha verde do IFRN em 2023">
+            <!-- Linhas primeiro, para nunca passarem por cima dos nomes -->
+            <path d="M 90 55 C 340 55, 430 145, 560 145" class="conv-path conv-path--conceicao" />
+            <path d="M 90 115 C 340 115, 430 145, 560 145" class="conv-path conv-path--lindaura" />
+            <path d="M 90 175 C 340 175, 430 145, 560 145" class="conv-path conv-path--gerson-a" />
+            <path d="M 90 235 C 340 235, 430 145, 560 145" class="conv-path conv-path--gerson-b" />
+            <path d="M 560 145 L 840 145" class="conv-path conv-path--ifrn" />
+
+            <line x1="72" y1="175" x2="72" y2="235" stroke="#93C5FD" stroke-width="2" stroke-dasharray="4 4" />
+
+            <!-- Nós e nomes posicionados acima de cada linha -->
+            <g class="conv-nodes-start">
+              <circle cx="90" cy="55" r="10" class="conv-node conv-node--conceicao" />
+              <text x="108" y="38" class="conv-label">Rafaella • Nossa Sra. da Conceição</text>
+
+              <circle cx="90" cy="115" r="10" class="conv-node conv-node--lindaura" />
+              <text x="108" y="98" class="conv-label">Paula • Lindaura Silva</text>
+
+              <circle cx="90" cy="175" r="10" class="conv-node conv-node--gerson-a" />
+              <text x="108" y="158" class="conv-label">Nicolly • Gerson Lopes (mesma sala)</text>
+
+              <circle cx="90" cy="235" r="10" class="conv-node conv-node--gerson-b" />
+              <text x="108" y="218" class="conv-label">Ingrid • Gerson Lopes (mesma sala)</text>
+            </g>
+
+            <circle cx="560" cy="145" r="16" class="conv-node conv-node--ifrn" />
+            <text x="560" y="110" text-anchor="middle" class="conv-label conv-label--ifrn">2023 • Encontro no
+              IFRN</text>
+            <text x="735" y="180" text-anchor="middle" class="conv-label conv-label--ifrn">2023 – 2026 • Uma só
+              história</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LINHA DO TEMPO + CARROSSEL POR ANO
+         ========================================================= -->
+    <section id="linha-do-tempo" class="section section--grid" aria-labelledby="timeline-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">2022 – 2026</span>
+          <h2 id="timeline-title" class="section-title">Nossa Linha do Tempo</h2>
+          <p class="section-subtitle">
+            Cinco capítulos que transformaram colegas de escola em uma história para a vida toda.
+          </p>
+        </header>
+
+        <div class="year-carousel" aria-label="Carrossel de momentos por ano">
+          <div class="year-carousel__tabs" role="tablist" aria-label="Selecionar ano do carrossel">
+            <button type="button" class="year-tab is-active" role="tab" aria-selected="true" data-year="2023">2023</button>
+            <button type="button" class="year-tab" role="tab" aria-selected="false" data-year="2024">2024</button>
+            <button type="button" class="year-tab" role="tab" aria-selected="false" data-year="2025">2025</button>
+            <button type="button" class="year-tab" role="tab" aria-selected="false" data-year="2026">2026</button>
+          </div>
+
+          <div class="year-carousel__stage">
+            <button type="button" id="carousel-prev" class="carousel-btn carousel-btn--prev"
+              aria-label="Slide anterior">&#10094;</button>
+            <div id="carousel-track" class="year-carousel__track" aria-live="polite"></div>
+            <button type="button" id="carousel-next" class="carousel-btn carousel-btn--next"
+              aria-label="Próximo slide">&#10095;</button>
+          </div>
+
+          <div id="carousel-dots" class="year-carousel__dots" role="tablist" aria-label="Indicadores do carrossel">
+          </div>
+        </div>
+
+        <div id="timeline-list" class="timeline-list">
+          <article class="timeline-item reveal-on-scroll" data-year="2022">
+            <div class="timeline-marker" aria-hidden="true"><span>2022</span></div>
+            <div class="timeline-card timeline-card--split">
+              <header class="timeline-card__header">
+                <span class="timeline-badge">Capítulo 1</span>
+                <h3>2022 – O início de um sonho</h3>
+              </header>
+              <p>
+                O último ano do Ensino Fundamental, as revisões para o Exame de Seleção, a ansiedade antes da lista
+                de aprovados e a vibração de cada família ao ver os nomes confirmados para o IFRN – Campus Apodi.
+              </p>
+              <ul class="timeline-tags" aria-label="Marcos de 2022">
+                <li class="tag-member tag-member--conceicao">9º ano • Nossa Sra. da Conceição</li>
+                <li class="tag-member tag-member--lindaura">9º ano • Lindaura Silva</li>
+                <li class="tag-member tag-member--gerson">9º ano • Gerson Lopes (mesma sala)</li>
+                <li>Aprovação no Exame de Seleção</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-on-scroll" data-year="2023">
+            <div class="timeline-marker" aria-hidden="true"><span>2023</span></div>
+            <div class="timeline-card">
+              <header class="timeline-card__header">
+                <span class="timeline-badge">Capítulo 2</span>
+                <h3>2023 – O primeiro ano</h3>
+              </header>
+              <p>
+                A chegada ao Campus Apodi revelou um universo muito mais amplo: a percepção de um ensino de ótima
+                qualidade, a adaptação para acompanhar todas as atividades e matérias (com a vitória de Nicolly ao
+                passar em Matemática), o inesquecível Halloween de Sabrina, a ONHB, o 1º lugar coletivo nos
+                Intercalouros de Informática e o nascimento da equipe "Estudados pela NASA" (Ingrid, Milton e
+                Ranielison), já com ouro na MOBFOG.
+              </p>
+              <ul class="timeline-tags" aria-label="Marcos de 2023">
+                <li>1º lugar Intercalouros Informática</li>
+                <li>Ouro na MOBFOG • ONHB</li>
+                <li>Halloween de Sabrina &amp; Matemática</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-on-scroll" data-year="2024">
+            <div class="timeline-marker" aria-hidden="true"><span>2024</span></div>
+            <div class="timeline-card">
+              <header class="timeline-card__header">
+                <span class="timeline-badge">Capítulo 3</span>
+                <h3>2024 – O segundo ano</h3>
+              </header>
+              <p>
+                Ano de amadurecimento e protagonismo em eventos: conquista coletiva da turma com o 1º lugar na FEISA
+                Informática, participações na Semana da Informática, FEMEC, NEABI, ONHB e MOBFOG, além do Prêmio FACUC
+                conquistado por Ingrid e Karine com a pesquisa "A representação do nordestino no cinema brasileiro".
+              </p>
+              <ul class="timeline-tags" aria-label="Marcos de 2024">
+                <li>1º lugar FEISA Informática</li>
+                <li>Prêmio FACUC</li>
+                <li>Semana da Informática • FEMEC • NEABI</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-on-scroll" data-year="2025">
+            <div class="timeline-marker" aria-hidden="true"><span>2025</span></div>
+            <div class="timeline-card">
+              <header class="timeline-card__header">
+                <span class="timeline-badge">Capítulo 4</span>
+                <h3>2025 – O terceiro ano</h3>
+              </header>
+              <p>
+                Consolidação técnica, protagonismo cultural e descoberta de vocações: Nicolly brilhou no NEABI e na
+                SECITEX, Rafaella viveu a Semana de Ciência e Tecnologia e o Leiturize-se, enquanto Ingrid estreava na
+                OBR em Natal — mantendo firme a trajetória na programação, na MOBFOG e na ONHB.
+              </p>
+              <ul class="timeline-tags" aria-label="Marcos de 2025">
+                <li>NEABI • SECITEX • Leiturize-se</li>
+                <li>1ª OBR em Natal</li>
+                <li>MOBFOG &amp; ONHB</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-on-scroll" data-year="2026">
+            <div class="timeline-marker" aria-hidden="true"><span>2026</span></div>
+            <div class="timeline-card">
+              <header class="timeline-card__header">
+                <span class="timeline-badge">Capítulo 5</span>
+                <h3>2026 – O último capítulo</h3>
+              </header>
+              <p>
+                Um encerramento histórico: Nicolly destacou-se no Mulheres Mil, no Inforró e na SECITEX em Natal com o
+                carinho de Anna Paulinna; Ingrid levou a robótica para o dia a dia dos alunos no estágio da Escola
+                Lindaura Silva, participou do projeto Computação nas Escolas e conquistou Medalha de Bronze na Olimpíada
+                de Espanhol; Rafaella apresentou o projeto Include na ECOP (Pau dos Ferros), participou da OP e do
+                Leiturize-se; e juntas na robótica brilharam na OBR em Natal (12/09/2026, com 1º lugar na modalidade
+                artística) e na etapa nacional/RoboCup em João Pessoa (23–26/11/2026), levando o incentivo do professor
+                Allyson.
+              </p>
+              <ul class="timeline-tags" aria-label="Marcos de 2026">
+                <li>Estágio Lindaura • Computação nas Escolas • Bronze Espanhol</li>
+                <li>Include (ECOP) • Mulheres Mil • SECITEX</li>
+                <li>OBR Natal (1º lugar) &amp; João Pessoa</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTADORES (ingressos)
+         ========================================================= -->
+    <section id="conquistas" class="stats-section" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 id="stats-title" class="sr-only">Nossas conquistas em números</h2>
+        <div id="stats-grid" class="stats-grid">
+          <!-- TODO: troque os data-target pelos números reais -->
+          <div class="stat-card">
+            <span class="stat-card__number" data-target="4">0</span>
+            <span class="stat-card__label">anos juntas no IFRN</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number" data-target="18">0</span>
+            <span class="stat-card__label">projetos e apresentações</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number" data-target="12">0</span>
+            <span class="stat-card__label">eventos e competições</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number" data-target="6">0</span>
+            <span class="stat-card__label">visitas técnicas e viagens</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         GALERIA, VÍDEOS E ANTES/DEPOIS
+         ========================================================= -->
+    <section id="galeria" class="section section--light" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Acervo digital</span>
+          <h2 id="galeria-title" class="section-title">Galeria de Fotos e Vídeos</h2>
+          <p class="section-subtitle">
+            Filtre por ano ou por integrante: a fita de cada foto mostra a cor de quem aparece nela.
+            Clique em uma polaroid para abrir em tela cheia.
+          </p>
+        </header>
+
+        <div class="gallery-controls" aria-label="Filtros da galeria">
+          <div class="filter-group" role="group" aria-label="Filtrar por ano">
+            <span class="filter-group__label">Ano:</span>
+            <button type="button" class="filter-btn is-active" data-filter-year="todos"
+              aria-pressed="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter-year="2022" aria-pressed="false">2022</button>
+            <button type="button" class="filter-btn" data-filter-year="2023" aria-pressed="false">2023</button>
+            <button type="button" class="filter-btn" data-filter-year="2024" aria-pressed="false">2024</button>
+            <button type="button" class="filter-btn" data-filter-year="2025" aria-pressed="false">2025</button>
+            <button type="button" class="filter-btn" data-filter-year="2026" aria-pressed="false">2026</button>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrar por integrante">
+            <span class="filter-group__label">Integrante:</span>
+            <button type="button" class="filter-btn is-active" data-filter-member="todas"
+              aria-pressed="true">Todas</button>
+            <button type="button" class="filter-btn" data-filter-member="rafaella"
+              aria-pressed="false">Rafaella</button>
+            <button type="button" class="filter-btn" data-filter-member="paula" aria-pressed="false">Paula</button>
+            <button type="button" class="filter-btn" data-filter-member="nicolly" aria-pressed="false">Nicolly</button>
+            <button type="button" class="filter-btn" data-filter-member="ingrid" aria-pressed="false">Ingrid</button>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+
+        <div class="videos-block">
+          <h3 class="subsection-title">Vídeos marcantes</h3>
+          <div id="videos-grid" class="videos-grid"></div>
+        </div>
+
+        <div id="antes-depois" class="before-after-block">
+          <h3 class="subsection-title">Antes e depois: do primeiro ao último ano</h3>
+          <p class="before-after-desc">
+            Arraste o controle para comparar a turma em <strong>2023 (1º ano)</strong> e em <strong>2026 (4º ano)</strong>.
+          </p>
+
+          <div class="ba-slider" id="ba-slider">
+            <figure class="ba-slider__frame">
+              <img src="img/fotosnicollyfagundes/fotodaturma2026formaturasabrina.JPG" alt="Turma reunida na formatura do quarto ano no IFRN, em 2026"
+                class="ba-slider__img ba-slider__img--after" loading="lazy">
+              <div class="ba-slider__before-wrap" id="ba-before-wrap">
+                <img src="img/turma2023.jpeg" alt="Turma de Informática no primeiro ano no IFRN, em 2023"
+                  class="ba-slider__img ba-slider__img--before" loading="lazy">
+              </div>
+              <span class="ba-label ba-label--before">2023 • 1º ano</span>
+              <span class="ba-label ba-label--after">2026 • 4º ano</span>
+              <div class="ba-divider" id="ba-divider" aria-hidden="true">
+                <span class="ba-handle">&#8596;</span>
+              </div>
+            </figure>
+
+            <label for="ba-range" class="sr-only">Comparar foto de 2023 e 2026</label>
+            <input type="range" id="ba-range" class="ba-range" min="0" max="100" value="50"
+              aria-label="Porcentagem de exibição entre 2023 e 2026">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIVÊNCIAS
+         ========================================================= -->
+    <section id="vivencias" class="section section--tinted" aria-labelledby="vivencias-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Vida no Campus Apodi</span>
+          <h2 id="vivencias-title" class="section-title">Pessoas, Conquistas e Vivências</h2>
+          <p class="section-subtitle">
+            O IFRN é feito de conhecimento, mas principalmente de quem divide os dias conosco:
+            professores, servidores, competições, risadas e superações.
+          </p>
+        </header>
+
+        <div class="experience-tabs" role="tablist" aria-label="Categorias de vivências">
+          <button type="button" class="exp-tab is-active" role="tab" aria-selected="true"
+            data-exp="professores">Professores &amp; Servidores</button>
+          <button type="button" class="exp-tab" role="tab" aria-selected="false" data-exp="eventos">Eventos &amp;
+            Competições</button>
+          <button type="button" class="exp-tab" role="tab" aria-selected="false" data-exp="projetos">Projetos &amp;
+            Apresentações</button>
+          <button type="button" class="exp-tab" role="tab" aria-selected="false" data-exp="amizades">Amizades &amp;
+            Superações</button>
+        </div>
+
+        <div id="experiences-grid" class="experiences-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIAGENS E VISITAS TÉCNICAS
+         ========================================================= -->
+    <section id="viagens" class="section section--light" aria-labelledby="viagens-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Estradas &amp; aprendizados</span>
+          <h2 id="viagens-title" class="section-title">Visitas Técnicas e Viagens</h2>
+          <p class="section-subtitle">
+            Escolha um destino no cartão-postal ou na lista para relembrar o que aprendemos fora da sala de aula.
+          </p>
+        </header>
+
+        <div class="trips-layout">
+          <div class="trips-map-card">
+            <svg id="trips-map-svg" class="trips-map-svg" viewBox="0 0 500 340" role="img"
+              aria-label="Mapa ilustrativo das viagens e visitas técnicas partindo de Apodi">
+              <rect x="0" y="0" width="500" height="340" rx="16" class="map-bg" />
+              <path d="M 110 210 Q 210 140 310 110" class="map-route" />
+              <path d="M 110 210 Q 250 220 390 190" class="map-route" />
+              <path d="M 110 210 Q 170 270 270 280" class="map-route" />
+              <path d="M 110 210 Q 150 110 210 70" class="map-route" />
+
+              <g class="map-origin">
+                <circle cx="110" cy="210" r="10" />
+                <text x="110" y="238" text-anchor="middle">Campus Apodi</text>
+              </g>
+
+              <g id="map-pins-layer"></g>
+            </svg>
+            <p class="trips-map-hint">clique em um marcador no mapa ou na lista</p>
+          </div>
+
+          <div class="trips-details-column">
+            <ul id="trips-list" class="trips-list" aria-label="Lista de visitas técnicas e viagens"></ul>
+            <article id="trip-detail-card" class="trip-detail-card" aria-live="polite"></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MURAL DE DEPOIMENTOS
+         ========================================================= -->
+    <section id="depoimentos" class="section section--stripes" aria-labelledby="depoimentos-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Vozes da cápsula</span>
+          <h2 id="depoimentos-title" class="section-title">Mural de Depoimentos</h2>
+          <p class="section-subtitle">
+            O relato de cada integrante, com a cor da escola onde tudo começou, e espaço aberto para
+            novos recados de colegas, professores e familiares.
+          </p>
+        </header>
+
+        <div id="testimonials-grid" class="testimonials-grid" aria-live="polite"></div>
+
+        <div class="testimonial-form-wrap">
+          <span class="tape tape--top tape--yellow" aria-hidden="true"></span>
+          <h3>Deixe sua mensagem no mural</h3>
+          <form id="testimonial-form" class="testimonial-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="dep-author">Seu nome</label>
+                <input type="text" id="dep-author" name="author" required maxlength="60"
+                  placeholder="Ex.: Maria Clara ou Prof. João">
+              </div>
+
+              <div class="form-field">
+                <label for="dep-role">Vínculo / assinatura visual</label>
+                <select id="dep-role" name="signature">
+                  <option value="ifrn">IFRN – Turma / Comunidade (verde IFRN)</option>
+                  <option value="rafaella">Rafaella Dias (Conceição)</option>
+                  <option value="paula">Paula Nicolly (Lindaura Silva)</option>
+                  <option value="nicolly">Nicolly Eduarda (Gerson Lopes)</option>
+                  <option value="ingrid">Ingrid Beatriz (Gerson Lopes)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="dep-message">Depoimento</label>
+              <textarea id="dep-message" name="message" rows="3" required maxlength="400"
+                placeholder="Escreva uma lembrança, um agradecimento ou um recado para o futuro..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary">Publicar no mural</button>
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DESPEDIDA E FUTURO
+         ========================================================= -->
+    <section id="despedida" class="section section--farewell" aria-labelledby="despedida-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">2026 &amp; além</span>
+          <h2 id="despedida-title" class="section-title">Carta de Despedida e Futuro</h2>
+          <p class="section-subtitle">
+            O ciclo no ensino técnico integrado se encerra, mas o que construímos no Campus Apodi segue conosco.
+          </p>
+        </header>
+
+        <div class="letter-box">
+          <div class="letter-controls">
+            <button type="button" id="open-letter-btn" class="btn btn--primary" aria-expanded="false"
+              aria-controls="letter-paper">
+              Abrir carta ao IFRN ✉️
+            </button>
+            <button type="button" id="skip-typing-btn" class="btn btn--ghost-dark" hidden>
+              Mostrar texto completo
+            </button>
+          </div>
+
+          <article id="letter-paper" class="letter-paper" hidden aria-live="polite">
+            <header class="letter-paper__header">
+              <p class="letter-date">Apodi/RN, 2026</p>
+              <h3>Querido IFRN – Campus Apodi,</h3>
+            </header>
+            <div id="letter-body" class="letter-paper__body"></div>
+            <footer class="letter-paper__footer">
+              <p>Com gratidão eterna,</p>
+              <p class="letter-signatures">Rafaella Dias, Paula Nicolly, Nicolly Eduarda e Ingrid Beatriz</p>
+            </footer>
+          </article>
+        </div>
+
+        <div class="dreams-block">
+          <h3 class="subsection-title">Nossos sonhos para o futuro</h3>
+          <div id="dreams-grid" class="dreams-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       RODAPÉ
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h2 class="footer-title">Memorial Digital: Nossa História no IFRN</h2>
+        <p>
+          Projeto avaliativo da disciplina de <strong>Programação para Internet</strong> –
+          IFRN – Campus Apodi (2023–2026).
+        </p>
+        <p class="footer-authors">
+          Desenvolvido por: Rafaella Dias, Paula Nicolly, Nicolly Eduarda e Ingrid Beatriz.
+        </p>
+      </div>
+
+      <div class="footer-col footer-privacy">
+        <h3>Privacidade e autorização de uso de imagem</h3>
+        <p>
+          Todas as fotografias, vídeos e relatos publicados neste memorial têm finalidade exclusivamente
+          acadêmica e comemorativa, com consentimento das autoras e dos participantes retratados. Os novos
+          depoimentos enviados ficam armazenados apenas no seu navegador (<code>localStorage</code>),
+          sem coleta de dados sensíveis e sem envio a servidores externos.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>IFRN – Campus Apodi • "Quatro caminhos, uma só história" • 2023–2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Voltar ao topo da página"
+    hidden>&#8593;</button>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__content">
+      <button type="button" id="lightbox-close" class="lightbox__close"
+        aria-label="Fechar visualização (Esc)">&times;</button>
+      <button type="button" id="lightbox-prev" class="lightbox__nav lightbox__nav--prev"
+        aria-label="Foto anterior (seta esquerda)">&#10094;</button>
+      <figure class="lightbox__figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption" class="lightbox__caption"></figcaption>
+      </figure>
+      <button type="button" id="lightbox-next" class="lightbox__nav lightbox__nav--next"
+        aria-label="Próxima foto (seta direita)">&#10095;</button>
+    </div>
+  </div>
+
+  <!-- script.js (dados e interatividade) vem primeiro; scrapbook.js adiciona o letreiro e as fotos arrastáveis -->
+  <script src="js/script.js" defer></script>
+  <script src="js/scrapbook.js" defer></script>
+</body>
+
+</html>

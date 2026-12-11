@@ -1,0 +1,272 @@
+/* ==========================================================================
+   extras.css: player da trilha, confete, efeito 3D, foto surpresa e quiz
+   Carregar DEPOIS do tema-pastel.css
+   ========================================================================== */
+
+/* ---------- Player da trilha ---------- */
+.audio-control.player {
+  position: relative;
+  margin-left: auto;
+}
+
+.player__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.85rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-white);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.player__toggle:hover,
+.player.is-playing .player__toggle {
+  background: var(--limao);
+}
+
+.eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  width: 16px;
+  height: 14px;
+}
+
+.eq i {
+  flex: 1;
+  height: 30%;
+  background: var(--ink);
+  border-radius: 2px;
+}
+
+.player.is-playing .eq i {
+  animation: eq-bounce 0.8s ease-in-out infinite alternate;
+}
+
+.eq i:nth-child(2) { animation-delay: 0.2s; }
+.eq i:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes eq-bounce {
+  from { height: 20%; }
+  to { height: 100%; }
+}
+
+.player__panel {
+  position: fixed;
+  right: 1rem;
+  top: calc(var(--header-height) + 12px);
+  z-index: 5;
+  width: min(330px, calc(100vw - 2rem));
+  padding: 1rem;
+  background: var(--paper-white);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--hard-shadow);
+}
+
+.player__panel[hidden] { display: none; }
+
+.player__kicker {
+  margin: 0;
+  font-family: var(--font-type);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.player__title {
+  margin: 0.1rem 0 0.7rem;
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.player__seek,
+.player__volume {
+  width: 100%;
+  accent-color: var(--laranja);
+}
+
+.player__times {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-type);
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+
+.player__controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.6rem 0;
+}
+
+.player__controls button {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper-white);
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.player__controls .player__play {
+  background: var(--laranja);
+}
+
+.player__controls button:hover {
+  background: var(--manteiga);
+}
+
+.player__vol {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.player__list {
+  list-style: none;
+  margin: 0;
+  padding: 0.6rem 0 0;
+  border-top: 2px dashed var(--border-subtle);
+}
+
+.player__list button {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.42rem 0.6rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.player__list button:hover { background: var(--azul); }
+.player__list button.is-current { background: var(--rosa); }
+.player__list button.is-broken { text-decoration: line-through; opacity: 0.5; }
+
+.player__list .n {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  font-family: var(--font-type);
+  font-size: 0.72rem;
+}
+
+/* ---------- Confete ---------- */
+.confetti {
+  position: fixed;
+  z-index: 3000;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  pointer-events: none;
+  animation: confetti-fall 1.2s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+
+@keyframes confetti-fall {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+  100% { transform: translate(var(--dx), calc(var(--dy) + 280px)) rotate(var(--rot)); opacity: 0; }
+}
+
+/* ---------- Efeito 3D nos cartões ---------- */
+.gallery-card,
+.stat-card,
+.exp-card,
+.dream-card,
+.testimonial-card {
+  transition: transform 0.18s ease-out, box-shadow 0.2s ease;
+  will-change: transform;
+}
+
+.is-tilting {
+  box-shadow: 6px 6px 0 var(--tinta);
+}
+
+/* ---------- Foto surpresa ---------- */
+.gallery-random {
+  align-self: flex-start;
+}
+
+/* ---------- Quiz ---------- */
+.quiz-card {
+  position: relative;
+  max-width: 720px;
+  margin-inline: auto;
+  padding: 1.75rem 1.5rem;
+  background: var(--paper-white);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--hard-shadow);
+  text-align: center;
+}
+
+.quiz-step {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-type);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--texto-destaque);
+}
+
+.quiz-question {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-title);
+  font-size: clamp(1.2rem, 2.6vw, 1.55rem);
+  line-height: 1.25;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.quiz-option {
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-sm);
+  background: var(--paper-white);
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background: var(--manteiga);
+  transform: translateX(4px);
+}
+
+.quiz-option:disabled { cursor: default; }
+.quiz-option.is-correct { background: var(--limao); }
+.quiz-option.is-wrong { background: var(--rosa); }
+
+.quiz-feedback {
+  min-height: 1.5rem;
+  margin: 0 0 1rem;
+  font-weight: 700;
+}
+
+@media (min-width: 640px) {
+  .quiz-options { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .player.is-playing .eq i { animation: none; height: 70%; }
+  .confetti { display: none; }
+}
