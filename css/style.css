@@ -1734,6 +1734,7 @@ textarea {
 .testimonial-card__quote {
   margin: 0;
   font-style: italic;
+  white-space: pre-line;
 }
 
 .testimonial-card__delete {
