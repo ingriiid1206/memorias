@@ -37,7 +37,7 @@ const MEMORIAL_DATA = {
   ],
 
   gallery: [
-  
+
     // 2023
     { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/intercalouros2023.jpeg', title: 'Intercalouros Informática 2023 • 1º lugar', desc: 'Conquista coletiva de toda a sala nos Intercalouros de 2023.' },
     { year: '2023', members: ['paula', 'rafaella'], img: F_R + 'mouraerafaella2023.jpeg', title: 'Paula e Rafaella (2023)', desc: 'Lembrança especial do primeiro ano juntas no campus.' },
@@ -469,49 +469,71 @@ function initTrips() {
   select(trips[0].id);
 }
 
-/* ---------- Depoimentos (localStorage) ---------- */
+/* ---------- Depoimentos (Supabase) ---------- */
 function initTestimonials() {
-  const KEY = 'memorial-depoimentos';
+  const SUPABASE_URL = 'https://dyeuvwuzlctzwlookova.supabase.co';
+  const SUPABASE_KEY = 'sb_publishable_DceWZAWpLBO60K6uDEO6EA_hnf_mFSW';
+  const API = SUPABASE_URL + '/rest/v1/depoimentos';
+  const headers = { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' };
+
   const grid = $('#testimonials-grid');
   const form = $('#testimonial-form');
   const feedback = $('#form-feedback');
-  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
-  const save = (items) => { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) { /* sem armazenamento */ } };
+  let remote = [];
 
   const render = () => {
-    const mine = load().map((t) => ({ ...t, custom: true }));
-    grid.innerHTML = [...MEMORIAL_DATA.testimonials, ...mine].map((t) => `
+    grid.innerHTML = [...MEMORIAL_DATA.testimonials, ...remote].map((t) => `
       <article class="testimonial-card" data-signature="${esc(t.signature)}">
         <div class="testimonial-card__header">
           <div class="testimonial-card__author">
             <span class="testimonial-card__avatar" aria-hidden="true">${esc(t.author.charAt(0).toUpperCase())}</span>
             <div><strong>${esc(t.author)}</strong>${t.role ? `<span>${esc(t.role)}</span>` : ''}</div>
           </div>
-          ${t.custom ? `<button type="button" class="testimonial-card__delete" data-id="${esc(t.id)}" aria-label="Apagar depoimento de ${esc(t.author)}">Apagar</button>` : ''}
         </div>
         <p class="testimonial-card__quote">${esc(t.message)}</p>
       </article>`).join('');
-    $$('.testimonial-card__delete', grid).forEach((b) => b.addEventListener('click', () => {
-      save(load().filter((t) => t.id !== b.dataset.id));
-      render();
-    }));
   };
 
-  form.addEventListener('submit', (e) => {
+  const load = async () => {
+    try {
+      const res = await fetch(`${API}?select=id,author,role,signature,message&order=created_at.desc&limit=50`, { headers });
+      if (!res.ok) throw new Error(res.status);
+      remote = await res.json();
+    } catch (err) {
+      feedback.textContent = 'Não foi possível carregar os recados dos colegas agora.';
+    }
+    render();
+  };
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const author = form.author.value.trim();
     const message = form.message.value.trim();
     if (!author || !message) { feedback.textContent = 'Preencha seu nome e o depoimento.'; return; }
     const sig = form.signature.value;
     const m = memberById(sig);
-    const items = load();
-    items.push({ id: 'u' + Date.now(), author, role: m ? m.schoolName : 'IFRN', signature: sig, message });
-    save(items);
-    form.reset();
-    feedback.textContent = 'Publicado no mural!';
-    render();
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    feedback.textContent = 'Enviando...';
+    try {
+      const res = await fetch(API, {
+        method: 'POST',
+        headers: { ...headers, Prefer: 'return=minimal' },
+        body: JSON.stringify({ author, role: m ? m.schoolName : 'IFRN', signature: sig, message })
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      feedback.textContent = 'Publicado no mural!';
+      await load();
+    } catch (err) {
+      feedback.textContent = 'Não foi possível publicar. Tente de novo.';
+    } finally {
+      btn.disabled = false;
+    }
   });
+
   render();
+  load();
 }
 
 /* ---------- Carta e sonhos ---------- */
