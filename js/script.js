@@ -16,7 +16,7 @@ const MEMORIAL_DATA = {
       origin: 'Veio do Colégio Nossa Senhora da Conceição',
       story: 'No 9º ano no Colégio Nossa Senhora da Conceição, já estava de saída e não levava tantas memórias boas de lá, mas gostava de muitos professores e teve um aprendizado muito grande. A preparação para o Exame de Seleção foi cansativa — o primeiro obstáculo foi disciplinar a mente diante do medo e da pressão em Apodi, mas manteve a expectativa e no final deu certo.' },
     { id: 'paula', school: 'lindaura', name: 'Paula Nicolly', schoolName: 'Escola Lindaura Silva',
-      meta: 'Técnico em Informática • turma 2023–2026', img: F_P + 'moura2025.JPG',
+      meta: 'Técnico em Informática • turma 2023–2026', img: F_P + 'WhatsApp Image 2026-12-11 at 10.45.04.jpeg',
       origin: 'Veio da Escola Lindaura Silva',
       story: 'O 9º ano na Escola Lindaura Silva foi um dos melhores do Ensino Fundamental, aproximando-se ainda mais dos colegas e amando os professores. Passou um ano inteiro no cursinho conciliando escola e estudos; não imaginava que fosse passar, mas no final deu tudo certo.' },
     { id: 'nicolly', school: 'gerson', name: 'Nicolly Eduarda Fagundes', schoolName: 'Escola Estadual Gerson Lopes',
@@ -39,7 +39,11 @@ const MEMORIAL_DATA = {
   gallery: [
 
     // 2023
+    { year: '2023', members: ['nicolly'], img: 'img/nicollyintercalouros.jpeg', title: 'Nicolly vendo jogos do intercalouros', desc: 'Registro expontaneos de Moura divando.' },
+    { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/registroturma2023.jpeg', title: 'turma de Imfrmática 2023', desc: 'Registro de um dia de aula em 2023.' },
     { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/intercalouros2023.jpeg', title: 'Intercalouros Informática 2023 • 1º lugar', desc: 'Conquista coletiva de toda a sala nos Intercalouros de 2023.' },
+    { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/arquibancadaintercalouros.jpeg', title: 'Arquibancada nos Intercalouros', desc: 'Torcida e união da turma na quadra em 2023.' },
+    { year: '2023', members: ['rafaella', 'nicolly'], img: 'img/rafaellaeniicollysemadec.jpeg', title: 'SEMADEC no IFRN', desc: 'Rafaella e Nicolly assistindo aos jogos da SEMADEC no IFRN 2023.' },
     { year: '2023', members: ['paula', 'rafaella'], img: F_R + 'mouraerafaella2023.jpeg', title: 'Paula e Rafaella (2023)', desc: 'Lembrança especial do primeiro ano juntas no campus.' },
     { year: '2023', members: ['ingrid'], img: F_I + 'ingridouromobfog.jpeg', title: 'Ouro na MOBFOG 2023', desc: 'Ingrid celebrando a primeira medalha de ouro com a equipe "Estudados pela NASA".' },
 
@@ -54,6 +58,7 @@ const MEMORIAL_DATA = {
     { year: '2024', members: ['nicolly'], img: F_N + 'projetocomchico2.jpeg', title: 'Projeto com Chico (Parte II)', desc: 'Mais um registro do trabalho apresentado com Chico.' },
 
     // 2025
+    { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/reuniaopreparacaofeisa.jpeg', title: ', Runião de preparação para a º ano', desc: 'A turma reunida e amadurecida no terceiro ano do curso.' },
     { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/turma2025.jpeg', title: 'Turma 2025 • 3º ano', desc: 'A turma reunida e amadurecida no terceiro ano do curso.' },
     { year: '2025', members: ['rafaella'], img: F_R + 'monhitoriaformatura2025.jpeg', title: 'Monitoria em 2025', desc: 'Registro de Rafaella na monitoria.' },
     { year: '2025', members: ['ingrid', 'rafaella'], img: F_R + 'ingridrafaelaclarissameninasnasteam.jpeg', title: 'Meninas na STEAM', desc: 'Ingrid, Rafaella, Clarissa RoboCup2026 divas de STEAM.' },
@@ -68,9 +73,16 @@ const MEMORIAL_DATA = {
     { year: '2025', members: ['nicolly', 'rafaella'], img: 'img/fagerafaella.JPG', title: 'Nicolly Fagundes e Rafaella', desc: 'Momento especial entre as duas amigas.' },
     { year: '2025', members: ['nicolly', 'ingrid'], img: 'img/fagingridevaldir.JPG', title: 'Nicolly, Ingrid e Valdir', desc: 'Despedida de um grande professor Terrivel.' },
     { year: '2025', members: ['nicolly'], img: F_N + 'fagejv.JPG', title: 'Nicolly Fagundes e João Victor', desc: 'Amizade agroinfo.' },
+    { year: '2025', members: ['nicolly'], img: 'img/fagenicollydupladenics.jpeg', title: 'Dupla de Nics', desc: 'Nicolly Fagundes e Nicolly em momento especial.' },
     { year: '2025', members: ['nicolly'], img: F_N + 'fagundesehudson.jpeg', title: 'Nicolly Fagundes e Hudson', desc: 'Parceria e boas lembranças da turma.' },
 
     // 2026
+    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/mourarafaellanicollyeingrid2026.JPG', title: 'As quatro juntas (2026)', desc: 'Paula Moura, Rafaella, Nicolly e Ingrid reunidas no último ano.' },
+    { year: '2026', members: ['paula'], img: 'img/bandameuchapa.jpeg', title: 'Banda Meu Chapa • NUARTE (2026)', desc: 'Paula Nicolly nos palcos com a banda Meu Chapa.' },
+    { year: '2026', members: ['paula'], img: F_P + 'WhatsApp Image 2026-12-11 at 10.45.04.jpeg', title: 'Formatura • Paula Nicolly', desc: 'Encerramento do ciclo de Paula Nicolly no IFRN Campus Apodi.' },
+    { year: '2026', members: ['nicolly', 'ingrid'], img: 'img/nicoolyeingrid2026rainhas.JPG', title: 'Nicolly e Ingrid (2026)', desc: 'Amizade da Gerson Lopes até a formatura no IFRN.' },
+    { year: '2026', members: ['rafaella', 'ingrid'], img: 'img/rafaellaingridealysson.JPG', title: 'Rafaella, Ingrid e Prof. Alysson', desc: 'Registro especial com o professor que as chamava de "engenheiras".' },
+    { year: '2026', members: ['nicolly'], img: 'img/fagnicollyeodette.jpeg', title: 'Nicolly e Odette', desc: 'Mais uma lembrança especial com Odette.' },
     { year: '2026', members: ['nicolly', 'ingrid'], img: F_N + 'antigoscolegasgerson.JPG', title: 'Diretamente do Gerson Lopes (2022)', desc: 'Cresce junto ao lado de vocês nunca perde a graça.' },
     { year: '2026', members: ['ingrid'], img: F_I + 'ingridejoaovictor.jpeg', title: 'Ingrid e Banana', desc: 'Menos que nada é impossível!!' },
     { year: '2026', members: ['nicolly', 'ingrid'], img: F_N + 'biaefag.jpg', title: 'Bia e Nicolly Fagundes', desc: 'Sorrir é bom, mas ao seu lado é muito melhor.' },
@@ -112,7 +124,7 @@ const MEMORIAL_DATA = {
   experiences: {
     professores: [
       { meta: '2026 • Setor de Comunicação', title: 'Anna Paulinna', text: 'Marcou Nicolly com muito carinho e acolhimento — dizia que ela era "como uma filha para ela".' },
-      { meta: '2026 • Manutenção e Eletrônica', title: 'Prof. Alysson / Allyson', text: 'Recém-chegado em 2026, o professor Alysson marcou Ingrid e Rafaella ao apoiá-las na OBR e inspirá-las nas conversas sobre circuitos e motores. Quando, às vezes, as chamava de "engenheiras" e falava sobre o domínio das duas meninas, despertou nelas a ideia de que, mesmo sendo mulheres, também pertencem a essa área.', img: 'img/viajemobrequipeeorientadorsaindoparajantaringriderafaela.JPG', alt: 'Equipe de robótica e orientador saindo para jantar na viagem da OBR' },
+      { meta: '2026 • Manutenção e Eletrônica', title: 'Prof. Alysson / Allyson', text: 'Recém-chegado em 2026, o professor Alysson marcou Ingrid e Rafaella ao apoiá-las na OBR e inspirá-las nas conversas sobre circuitos e motores. Quando, às vezes, as chamava de "engenheiras" e falava sobre o domínio das duas meninas, despertou nelas a ideia de que, mesmo sendo mulheres, também pertencem a essa área.', img: 'img/rafaellaingridealysson.JPG', alt: 'Rafaella, Ingrid e o professor Alysson no IFRN' },
       { meta: 'Professor Marcante • Ingrid', title: 'Prof. Valdir', text: 'Entre o jeito sério e os bordões brincalhões como "vocês são terríveix" e "dúvidas? só dívidas", o professor Valdir marcou Ingrid por sua sinceridade. Justamente quando ela se sentia perdida e incapaz, ele disse, sem saber o impacto que causaria, que ela era maior do que pensava.', img: 'img/fagingridevaldir.JPG', alt: 'Nicolly Fagundes, Ingrid Beatriz e o professor Valdir no campus' },
       { meta: '2024 • Inglês (Paula Nicolly)', title: 'Profa. Sabrina Guedes', text: 'Marcou Paula em 2024 com a história inesquecível do poço: "menina Paula Nicolly foi cavar um poço?"' }
     ],
@@ -481,6 +493,26 @@ function initTestimonials() {
   const feedback = $('#form-feedback');
   let remote = [];
 
+  const compressImage = (file) => new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const max = 720;
+        const scale = Math.min(1, max / Math.max(img.width, img.height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL('image/jpeg', 0.75));
+      };
+      img.onerror = () => resolve(null);
+      img.src = reader.result;
+    };
+    reader.onerror = () => resolve(null);
+    reader.readAsDataURL(file);
+  });
+
   const render = () => {
     grid.innerHTML = [...MEMORIAL_DATA.testimonials, ...remote].map((t) => `
       <article class="testimonial-card" data-signature="${esc(t.signature)}">
@@ -491,12 +523,13 @@ function initTestimonials() {
           </div>
         </div>
         <p class="testimonial-card__quote">${esc(t.message)}</p>
+        ${t.photo_url ? `<img class="testimonial-card__photo" src="${esc(t.photo_url)}" alt="Foto anexada por ${esc(t.author)}" loading="lazy">` : ''}
       </article>`).join('');
   };
 
   const load = async () => {
     try {
-      const res = await fetch(`${API}?select=id,author,role,signature,message&order=created_at.desc&limit=50`, { headers });
+      const res = await fetch(`${API}?select=id,author,role,signature,message,photo_url&order=created_at.desc&limit=50`, { headers });
       if (!res.ok) throw new Error(res.status);
       remote = await res.json();
     } catch (err) {
@@ -512,14 +545,16 @@ function initTestimonials() {
     if (!author || !message) { feedback.textContent = 'Preencha seu nome e o depoimento.'; return; }
     const sig = form.signature.value;
     const m = memberById(sig);
+    const file = form.photo?.files?.[0];
     const btn = form.querySelector('button[type="submit"]');
     btn.disabled = true;
     feedback.textContent = 'Enviando...';
     try {
+      const photo_url = file ? await compressImage(file) : null;
       const res = await fetch(API, {
         method: 'POST',
         headers: { ...headers, Prefer: 'return=minimal' },
-        body: JSON.stringify({ author, role: m ? m.schoolName : 'IFRN', signature: sig, message })
+        body: JSON.stringify({ author, role: m ? m.schoolName : 'IFRN', signature: sig, message, photo_url })
       });
       if (!res.ok) throw new Error(res.status);
       form.reset();

@@ -1737,6 +1737,16 @@ textarea {
   white-space: pre-line;
 }
 
+.testimonial-card__photo {
+  width: 100%;
+  height: auto;
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--ink);
+  background-color: #F4F5F7;
+}
+
 .testimonial-card__delete {
   border: 1.5px solid var(--ink);
   background: transparent;
