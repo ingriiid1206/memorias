@@ -420,10 +420,10 @@ h4,
 }
 
 .tv {
-  --tv-top: 12%;
-  --tv-right: 14%;
-  --tv-bottom: 22%;
-  --tv-left: 8%;
+  --tv-top: 13%;
+  --tv-right: 16%;
+  --tv-bottom: 18%;
+  --tv-left: 10%;
   position: relative;
   aspect-ratio: 4 / 3;
   max-width: 560px;
@@ -433,15 +433,13 @@ h4,
 .tv video {
   position: absolute;
   top: var(--tv-top);
-  right: var(--tv-right);
-  bottom: var(--tv-bottom);
   left: var(--tv-left);
-  width: auto;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: cover;
+  width: calc(100% - var(--tv-left) - var(--tv-right));
+  height: calc(100% - var(--tv-top) - var(--tv-bottom));
+  object-fit: contain;
+  background-color: #111827;
   border-radius: 8px;
-  z-index: 1;
+  z-index: 2;
 }
 
 .tv__frame {
@@ -450,7 +448,7 @@ h4,
   width: 100%;
   height: 100%;
   object-fit: contain;
-  z-index: 2;
+  z-index: 1;
   pointer-events: none;
 }
 

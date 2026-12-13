@@ -31,9 +31,9 @@ const MEMORIAL_DATA = {
 
   slides: [
     { year: '2023', title: 'Chegada ao Campus Apodi', text: 'Um universo mais amplo: 1º lugar coletivo nos Intercalouros, ouro na MOBFOG, o Halloween de Sabrina, ONHB e as dezenas de descobertas em um universo novo.', img: 'img/intercalouros2023.jpeg' },
-    { year: '2024', title: 'Protagonismo em eventos', text: '1º lugar coletivo na FEISA Informática, Prêmio FACUC ("A representação do nordestino no cinema brasileiro"), ONHB, Semana da Informática, FEMEC e NEABI.', img: F_N + 'feisa.jpeg' },
+    { year: '2024', title: 'Protagonismo em eventos', text: '1º lugar coletivo na FEISA Informática, Prêmio FACUC ("A representação do nordestino no cinema brasileiro"), ONHB, Semana da Informática, FEMEC e NEABI.', img: 'img/meninaafeisa.jpeg' },
     { year: '2025', title: 'Consolidação técnica e cultural', text: 'NEABI, SECITEX, Semana de Ciência e Tecnologia, Leiturize-se, 1ª OBR em Natal, confraternizações da turma, MOBFOG e ONHB.', img: 'img/turma2025.jpeg' },
-    { year: '2026', title: 'O último capítulo', text: 'Estágio de Ingrid na Escola Lindaura Silva com robótica, Computação nas Escolas, Medalha de Bronze na Olimpíada de Espanhol, Projeto Include na ECOP (Pau dos Ferros), Mulheres Mil, Inforró, OBR Natal (1º lugar) e João Pessoa (23–26/11/2026).', img: 'img/equipeobrestadual.jpeg' }
+    { year: '2026', title: 'O último capítulo', text: 'Estágio de Ingrid na Escola Lindaura Silva com robótica, Computação nas Escolas, Medalha de Bronze na Olimpíada de Espanhol, Projeto Include na ECOP (Pau dos Ferros), Mulheres Mil, Inforró, OBR Natal (1º lugar) e João Pessoa (23–26/11/2026).', img: 'img/meninas2026.jpeg' }
   ],
 
   gallery: [
@@ -78,7 +78,6 @@ const MEMORIAL_DATA = {
     { year: '2025', members: ['nicolly'], img: F_N + 'fagundesehudson.jpeg', title: 'Nicolly Fagundes e Hudson', desc: 'Parceria e boas lembranças da turma.' },
 
     // 2026
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/mourarafaellanicollyeingrid2026.JPG', title: 'As quatro juntas (2026)', desc: 'Paula Moura, Rafaella, Nicolly e Ingrid reunidas no último ano.' },
     { year: '2026', members: ['paula'], img: 'img/bandameuchapa.jpeg', title: 'Banda Meu Chapa • NUARTE (2026)', desc: 'Paula Nicolly nos palcos com a banda Meu Chapa.' },
     { year: '2026', members: ['paula'], img: F_P + 'WhatsApp Image 2026-12-11 at 10.45.04.jpeg', title: 'Formatura • Paula Nicolly', desc: 'Encerramento do ciclo de Paula Nicolly no IFRN Campus Apodi.' },
     { year: '2026', members: ['nicolly', 'ingrid'], img: 'img/nicoolyeingrid2026rainhas.JPG', title: 'Nicolly e Ingrid (2026)', desc: 'Amizade da Gerson Lopes até a formatura no IFRN.' },
@@ -121,21 +120,10 @@ const MEMORIAL_DATA = {
     { year: '2026', members: ['ingrid'], img: 'img/ingrideranilisonsaojoaodolindauraestagio.JPG', title: 'São João na Escola Lindaura Silva', desc: 'Ingrid e Ranielison no São João durante o estágio.' },
     { year: '2026', members: ['ingrid'], img: 'img/ingridfotoespontaneaformatura.jpeg', title: 'Ingrid espontânea na formatura', desc: 'Sorriso espontâneo no dia da formatura.' },
     { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/lanhouseinforro.jpeg', title: 'Lan house do Inforró', desc: 'Mais um registro divertido da barraca de São João.' },
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/lanhouseinforro (1).jpeg', title: 'Bastidores da lan house do Inforró', desc: 'Alegria da turma no Inforró.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/obrestadualfimdaapresentacaocampea.jpeg', title: 'Fim da apresentação campeã na OBR', desc: 'Emoção após a apresentação que garantiu o 1º lugar estadual.' },
-    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/obrnoifatetardedanoite.jpeg', title: 'OBR no IF até tarde da noite', desc: 'Dedicação intensa nos laboratórios preparando os robôs.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/preparacaodaobratetardenoif.jpeg', title: 'Preparação da OBR no IF', desc: 'Ajustes finais antes da competição estadual.' },
-    { year: '2026', members: ['rafaella'], img: 'img/rafaellainiciandoroborainha.jpeg', title: 'Iniciando o robô Rainha', desc: 'Rafaella nos primeiros passos da montagem do robô Rainha.' },
     { year: '2026', members: ['rafaella'], img: 'img/rafaellaeroborainhanocarro.jpeg', title: 'Rafaella e o robô Rainha no carro', desc: 'Levando o robô Rainha para competir.' },
-    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (1).jpeg', title: 'Rafaella e o robô Rainha (2)', desc: 'Mais um registro da viagem com o robô Rainha.' },
-    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (2).jpeg', title: 'Rafaella e o robô Rainha (3)', desc: 'Bastidores da equipe no trajeto da competição.' },
-    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (3).jpeg', title: 'Rafaella e o robô Rainha (4)', desc: 'Cuidando de cada detalhe do robô no caminho.' },
-    { year: '2026', members: ['rafaella'], img: 'img/rafaellaeoroborainhanocarro (4).jpeg', title: 'Rafaella e o robô Rainha (5)', desc: 'Rumo à competição com o robô Rainha.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/robocupeequipealicemirim.jpeg', title: 'RoboCup & equipe Alice Mirim', desc: 'Encontro e parceria na RoboCup em João Pessoa.' },
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.41.58.jpeg', title: 'Memórias de 2026 (1)', desc: 'Registro especial da reta final no IFRN.' },
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.41.58 (1).jpeg', title: 'Memórias de 2026 (2)', desc: 'Mais uma lembrança juntas em 2026.' },
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.41.58 (2).jpeg', title: 'Memórias de 2026 (3)', desc: 'Momento especial do último ano.' },
-    { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/WhatsApp Image 2026-12-11 at 20.42.04.jpeg', title: 'Memórias de 2026 (4)', desc: 'Recordação de 2026 no Campus Apodi.' }
   ],
 
   videos: [
@@ -417,7 +405,7 @@ function initVideos() {
     <article class="video-card">
       <div class="tv">
         <video controls preload="metadata" ${v.poster ? `poster="${esc(v.poster)}"` : ''} src="${esc(v.src)}"></video>
-        <img class="tv__frame" src="img/tv.png" alt="" aria-hidden="true">
+        <img class="tv__frame" src="img/tv.jfif" alt="" aria-hidden="true">
       </div>
       <div class="video-card__body"><h4>${esc(v.title)}</h4><p>${esc(v.desc)}</p></div>
     </article>`).join('');
