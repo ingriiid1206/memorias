@@ -33,7 +33,7 @@ const MEMORIAL_DATA = {
     { year: '2023', title: 'Chegada ao Campus Apodi', text: 'Um universo mais amplo: 1º lugar coletivo nos Intercalouros, ouro na MOBFOG, o Halloween de Sabrina, ONHB e as dezenas de descobertas em um universo novo.', img: 'img/intercalouros2023.jpeg' },
     { year: '2024', title: 'Protagonismo em eventos', text: '1º lugar coletivo na FEISA Informática, Prêmio FACUC ("A representação do nordestino no cinema brasileiro"), ONHB, Semana da Informática, FEMEC e NEABI.', img: 'img/meninaafeisa.jpeg' },
     { year: '2025', title: 'Consolidação técnica e cultural', text: 'NEABI, SECITEX, Semana de Ciência e Tecnologia, Leiturize-se, 1ª OBR em Natal, confraternizações da turma, MOBFOG e ONHB.', img: 'img/turma2025.jpeg' },
-    { year: '2026', title: 'O último capítulo', text: 'Estágio de Ingrid na Escola Lindaura Silva com robótica, Computação nas Escolas, Medalha de Bronze na Olimpíada de Espanhol, Projeto Include na ECOP (Pau dos Ferros), Mulheres Mil, Inforró, OBR Natal (1º lugar) e João Pessoa (23–26/11/2026).', img: 'img/meninas2026.jpeg' }
+    { year: '2026', title: 'O último capítulo', text: 'Estágio de Ingrid na Escola Lindaura Silva com robótica, Computação nas Escolas, Medalha de Bronze na Olimpíada de Espanhol, Projeto Include na ECOP (Pau dos Ferros), Mulheres Mil, Inforró, OBR Natal (1º lugar) e João Pessoa (23–26/11/2026).', img: 'img/meninas2026.JPG' }
   ],
 
   gallery: [
@@ -133,9 +133,9 @@ const MEMORIAL_DATA = {
   experiences: {
     professores: [
       { meta: '2026 • Setor de Comunicação', title: 'Anna Paulinna', text: 'Marcou Nicolly com muito carinho e acolhimento — dizia que ela era "como uma filha para ela".' },
+      { meta: '2024 • Inglês (Paula Nicolly)', title: 'Profa. Sabrina Guedes', text: 'Marcou Paula em 2024 com a história inesquecível do poço: "menina Paula Nicolly foi cavar um poço?"' },
       { meta: '2026 • Manutenção e Eletrônica', title: 'Prof. Alysson / Allyson', text: 'Recém-chegado em 2026, o professor Alysson marcou Ingrid e Rafaella ao apoiá-las na OBR e inspirá-las nas conversas sobre circuitos e motores. Quando, às vezes, as chamava de "engenheiras" e falava sobre o domínio das duas meninas, despertou nelas a ideia de que, mesmo sendo mulheres, também pertencem a essa área.', img: 'img/rafaellaingridealysson.JPG', alt: 'Rafaella, Ingrid e o professor Alysson no IFRN' },
-      { meta: 'Professor Marcante • Ingrid', title: 'Prof. Valdir', text: 'Entre o jeito sério e os bordões brincalhões como "vocês são terríveix" e "dúvidas? só dívidas", o professor Valdir marcou Ingrid por sua sinceridade. Justamente quando ela se sentia perdida e incapaz, ele disse, sem saber o impacto que causaria, que ela era maior do que pensava.', img: 'img/fagingridevaldir.JPG', alt: 'Nicolly Fagundes, Ingrid Beatriz e o professor Valdir no campus' },
-      { meta: '2024 • Inglês (Paula Nicolly)', title: 'Profa. Sabrina Guedes', text: 'Marcou Paula em 2024 com a história inesquecível do poço: "menina Paula Nicolly foi cavar um poço?"' }
+      { meta: 'Professor Marcante • Ingrid', title: 'Prof. Valdir', text: 'Entre o jeito sério e os bordões brincalhões como "vocês são terríveix" e "dúvidas? só dívidas", o professor Valdir marcou Ingrid por sua sinceridade. Justamente quando ela se sentia perdida e incapaz, ele disse, sem saber o impacto que causaria, que ela era maior do que pensava.', img: 'img/fagingridevaldir.JPG', alt: 'Nicolly Fagundes, Ingrid Beatriz e o professor Valdipuscam,oço?"' }
     ],
     eventos: [
       { meta: '2023 & 2024 • Conquista de Toda a Sala', title: 'Intercalouros (2023) & FEISA Informática (2024)', text: '1º lugar coletivo da turma de Informática nas duas competições, além das edições da ONHB (2023–2024) e Halloween de Sabrina (2023).' },
@@ -150,7 +150,7 @@ const MEMORIAL_DATA = {
       { meta: '2024 • Prêmio FACUC', title: '"A representação do nordestino no cinema brasileiro"', text: 'Pesquisa premiada de Ingrid Beatriz e Karine na FACUC 2024.' }
     ],
     amizades: [
-      { meta: '2023 • Acolhimento & Equipe', title: 'Estudados pela NASA & Vitória em Matemática', text: 'Ingrid acolhida por Ranielison e equipe com Milton na MOBFOG; Nicolly superando Matemática no 1º ano.' },
+      { meta: '2023 • Acolhimento & Equipe', title: 'Estudados pela NASA & Vitória em Matemática', text: 'Ingrid acolhida com sua primeira equipe de competições na MOBFOG; Nicolly superando Matemática no 1º ano.' },
       { meta: 'Superação • Rafaella & Paula', title: 'Vencer a timidez e acompanhar o ritmo do campus', text: 'Rafaella superou a dificuldade de acompanhar tudo no campus descobrindo áreas que ama; Paula venceu a vergonha de conversar com as pessoas e construiu amizades incríveis.' },
       { meta: 'Histórias Engraçadas da Turma', title: 'Fotos de Valdir, poço de Sabrina, relatório de Albenes & mochilas', text: 'Fotos de Valdir espalhadas pelo campus; os meninos prendendo mochilas; "foi cavar um poço?" (2024); relatório de Albenes (2024); lavagem dos cachorros (2026); e a batata frita / cuscuz / alojo da Moura!' }
     ]
