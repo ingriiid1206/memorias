@@ -1,6 +1,7 @@
 /* ==========================================================================
-   extras.css: player da trilha, confete, efeito 3D, foto surpresa e quiz
-   Carregar DEPOIS do tema-pastel.css
+   extras.css: player da trilha, confete, efeito 3D, foto surpresa, quiz,
+   mural de depoimentos e retoques visuais
+   Carregar DEPOIS do tema-pastel.css  (arquivo: css/extras.css)
    ========================================================================== */
 
 /* ---------- Player da trilha ---------- */
@@ -216,6 +217,22 @@
   text-align: center;
 }
 
+.quiz-progress {
+  height: 10px;
+  margin: -0.4rem 0 1.1rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-white);
+  overflow: hidden;
+}
+
+.quiz-progress span {
+  display: block;
+  height: 100%;
+  background: var(--laranja);
+  transition: width 0.4s ease;
+}
+
 .quiz-step {
   margin: 0 0 0.4rem;
   font-family: var(--font-type);
@@ -266,7 +283,111 @@
   .quiz-options { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* ---------- Mural de depoimentos ---------- */
+.testimonial-card__quote.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.testimonial-card__more {
+  align-self: flex-start;
+  padding: 0.3rem 0.85rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.testimonial-card__more:hover {
+  background: var(--manteiga);
+}
+
+/* Cartões do mural com a mesma altura dentro de cada linha */
+.testimonials-grid {
+  align-items: start;
+}
+
+/* Cartão "IFRN / comunidade" (sem integrante) usa o verde de destaque */
+.testimonial-card[data-signature="ifrn"] {
+  border-left-color: var(--limao);
+  border-top: 5px solid var(--limao);
+}
+
+.testimonial-card[data-signature="ifrn"] .testimonial-card__avatar {
+  background-color: var(--limao);
+  color: var(--tinta);
+}
+
+/* ---------- Retoques visuais ---------- */
+
+/* Subtítulos de bloco ganham um marca-texto */
+.subsection-title {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0 0.4rem;
+  background: linear-gradient(transparent 62%, var(--manteiga) 62%);
+}
+
+/* Cartões de vivências com cores de topo alternadas */
+.exp-card {
+  border-top: 6px solid var(--rosa);
+}
+
+.exp-card:nth-child(4n + 2) { border-top-color: var(--azul); }
+.exp-card:nth-child(4n + 3) { border-top-color: var(--limao); }
+.exp-card:nth-child(4n + 4) { border-top-color: var(--lavanda); }
+
+/* Fotos da galeria ampliam de leve ao passar o mouse */
+.gallery-card__img-wrap img {
+  transition: transform 0.35s ease;
+}
+
+.gallery-card:hover .gallery-card__img-wrap img {
+  transform: scale(1.04);
+}
+
+/* Botões de navegação do lightbox */
+.lightbox__nav[hidden] { display: none; }
+
+.lightbox__close:hover,
+.lightbox__nav:hover {
+  background: var(--manteiga);
+}
+
+/* Cartões de sonhos e estatísticas mais legíveis */
+.dream-card p {
+  line-height: 1.55;
+}
+
+/* Botão de voltar ao topo reage ao mouse */
+.back-to-top {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  background: var(--laranja);
+  color: var(--tinta);
+}
+
+/* Celular: player ocupa a largura útil e o quiz respira melhor */
+@media (max-width: 520px) {
+  .player__label { display: none; }
+
+  .quiz-card { padding: 1.25rem 1rem; }
+  .subsection-title { font-size: 1.25rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .player.is-playing .eq i { animation: none; height: 70%; }
   .confetti { display: none; }
+  .gallery-card:hover .gallery-card__img-wrap img { transform: none; }
 }

@@ -4,16 +4,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#F1F4EA">
+  <meta name="theme-color" content="#FFFFFF">
   <meta name="description"
     content="Memorial Digital: Nossa História no IFRN – Campus Apodi (2023–2026). Cápsula do tempo de Rafaella Dias, Paula Nicolly, Nicolly Eduarda e Ingrid Beatriz.">
   <title>Memorial Digital: Nossa História no IFRN | Campus Apodi (2023–2026)</title>
 
-  <!-- Fontes: Bricolage Grotesque (títulos), Newsreader (texto), Caveat (letra de mão), Special Elite (carimbos) -->
+  <!-- Fontes: Space Grotesk (títulos), DM Sans (texto), Space Mono (carimbos), Caveat (letra de mão) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Caveat:wght@500;700&family=Special+Elite&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500..800&family=Space+Mono:wght@400;700&family=DM+Sans:opsz,wght@9..40,400..700&family=Caveat:wght@500;700&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
@@ -46,19 +46,8 @@
         </span>
       </a>
 
-      <!-- Trilha sonora opcional (começa muda) -->
-      <div class="audio-control" aria-label="Controle de trilha sonora">
-        <video id="bg-audio" class="sr-only" loop preload="metadata" muted playsinline aria-hidden="true">
-          <source src="audio/maladragem.mp4" type="video/mp4">
-          <source src="audio/trilha.mp4" type="video/mp4">
-          <source src="audio/trilha-sonora.mp3" type="audio/mpeg">
-        </video>
-        <button type="button" id="audio-toggle" class="audio-btn" aria-pressed="false"
-          aria-label="Reproduzir trilha sonora ambiente (inicia silenciada)" title="Trilha sonora">
-          <span class="audio-btn__icon" aria-hidden="true">🔇</span>
-          <span class="audio-btn__label">Trilha</span>
-        </button>
-      </div>
+      <!-- Player da trilha sonora: o scrapbook.js monta o conteúdo (playlist na pasta audio/) -->
+      <div class="audio-control" role="group" aria-label="Controle de trilha sonora"></div>
 
       <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
         aria-label="Abrir menu de navegação">
@@ -153,7 +142,7 @@
               <span class="tape tape--top tape--conceicao"></span>
               <span class="photo-slot photo-slot--polaroid">
                 <img class="photo-slot__media" src="img/psicina2025.jpeg"
-                  alt="Turma de Informática reunida no terceiro ano em 2025">
+                  alt="Turma de Informática na confraternização da piscina em 2025">
                 <img class="photo-slot__frame" src="img/polaroid.png" alt="">
               </span>
             </figure>
@@ -161,7 +150,7 @@
             <figure class="memory-box__item draggable" style="--left:30%; --top:-6%; --w:40%; --r:4deg; --i:1">
               <span class="tape tape--top tape--lindaura"></span>
               <span class="photo-slot photo-slot--polaroid">
-                <img class="photo-slot__media" src="img/meninasejv.JPG">
+                <img class="photo-slot__media" src="img/meninasejv.JPG" alt="Meninas da turma com João Victor">
                 <img class="photo-slot__frame" src="img/polaroid.png" alt="">
               </span>
             </figure>
@@ -169,7 +158,7 @@
             <figure class="memory-box__item draggable" style="--left:57%; --top:8%; --w:40%; --r:9deg; --i:2">
               <span class="tape tape--top tape--gerson"></span>
               <span class="photo-slot photo-slot--polaroid">
-                <img class="photo-slot__media" src="img/boloturma2025.jpeg" alt="Turma reunida no terceiro ano em 2025">
+                <img class="photo-slot__media" src="img/boloturma2025.jpeg" alt="Turma reunida com o bolo em 2025">
                 <img class="photo-slot__frame" src="img/polaroid.png" alt="">
               </span>
             </figure>
@@ -191,7 +180,7 @@
       </div>
     </section>
 
-    <!-- Faixa de texto em movimento (o script.js clona os itens para o loop ficar contínuo) -->
+    <!-- Faixa de texto em movimento (o scrapbook.js clona os itens para o loop ficar contínuo) -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
         <span class="marquee__item">quatro caminhos</span>
@@ -286,7 +275,7 @@
           <span class="section-kicker">2022 – 2026</span>
           <h2 id="timeline-title" class="section-title">Nossa Linha do Tempo</h2>
           <p class="section-subtitle">
-            Cinco capítulos que transformaram colegas de escola em uma história para a vida toda.
+            Quatro anos de capítulos que transformaram colegas de escola em uma história para a vida toda.
           </p>
         </header>
 
@@ -314,7 +303,7 @@
     </section>
 
     <!-- =========================================================
-         CONTADORES (ingressos)
+         CONTADORES
          ========================================================= -->
     <section id="conquistas" class="stats-section" aria-labelledby="stats-title">
       <div class="container">
@@ -342,16 +331,16 @@
     </section>
 
     <!-- =========================================================
-         GALERIA, VÍDEOS E ANTES/DEPOIS
+         GALERIA E ANTES/DEPOIS
          ========================================================= -->
     <section id="galeria" class="section section--light" aria-labelledby="galeria-title">
       <div class="container">
         <header class="section-header">
           <span class="section-kicker">Acervo digital</span>
-          <h2 id="galeria-title" class="section-title">Galeria de Fotos e Vídeos</h2>
+          <h2 id="galeria-title" class="section-title">Galeria de Fotos</h2>
           <p class="section-subtitle">
-            Filtre por ano ou por integrante: a fita de cada foto mostra a cor de quem aparece nela.
-            Clique em uma polaroid para abrir em tela cheia.
+            Filtre por ano ou por integrante: a faixa colorida de cada foto mostra a cor de quem aparece nela.
+            Clique em uma foto para abrir em tela cheia.
           </p>
         </header>
 
@@ -379,11 +368,6 @@
         </div>
 
         <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
-
-        <div class="videos-block">
-          <h3 class="subsection-title">Vídeos marcantes</h3>
-          <div id="videos-grid" class="videos-grid"></div>
-        </div>
 
         <div id="antes-depois" class="before-after-block">
           <h3 class="subsection-title">Antes e depois: do primeiro ao último ano</h3>
@@ -488,6 +472,7 @@
 
     <!-- =========================================================
          MURAL DE DEPOIMENTOS
+         (o Quiz é criado automaticamente pelo scrapbook.js logo acima desta seção)
          ========================================================= -->
     <section id="depoimentos" class="section section--stripes" aria-labelledby="depoimentos-title">
       <div class="container">
@@ -500,7 +485,11 @@
           </p>
         </header>
 
+        <h3 class="subsection-title">As 4 integrantes</h3>
         <div id="testimonials-grid" class="testimonials-grid" aria-live="polite"></div>
+
+        <h3 class="subsection-title">Recados da turma, professores e familiares</h3>
+        <div id="testimonials-community-grid" class="testimonials-grid" aria-live="polite"></div>
 
         <div class="testimonial-form-wrap">
           <span class="tape tape--top tape--yellow" aria-hidden="true"></span>
@@ -609,7 +598,7 @@
       <div class="footer-col footer-privacy">
         <h3>Privacidade e autorização de uso de imagem</h3>
         <p>Os depoimentos enviados ficam armazenados em um banco de dados e são exibidos publicamente neste mural. Não
-          envie dados pessoais sensíveis. </p>
+          envie dados pessoais sensíveis.</p>
       </div>
     </div>
 
@@ -640,7 +629,7 @@
     </div>
   </div>
 
-  <!-- script.js (dados e interatividade) vem primeiro; scrapbook.js adiciona o letreiro e as fotos arrastáveis -->
+  <!-- script.js (dados e interatividade) vem primeiro; scrapbook.js adiciona player, quiz, confete e fotos arrastáveis -->
   <script src="js/script.js" defer></script>
   <script src="js/scrapbook.js" defer></script>
 </body>

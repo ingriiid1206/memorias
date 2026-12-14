@@ -21,11 +21,11 @@ const MEMORIAL_DATA = {
       story: 'O 9º ano na Escola Lindaura Silva foi um dos melhores do Ensino Fundamental, aproximando-se ainda mais dos colegas e amando os professores. Passou um ano inteiro no cursinho conciliando escola e estudos; não imaginava que fosse passar, mas no final deu tudo certo.' },
     { id: 'nicolly', school: 'gerson', name: 'Nicolly Eduarda Fagundes', schoolName: 'Escola Estadual Gerson Lopes',
       meta: 'Técnico em Informática • turma 2023–2026', img: F_N + 'fotodeformatura.jpeg',
-      origin: 'Veio da Escola Gerson Lopes ',
+      origin: 'Veio da Escola Gerson Lopes',
       story: 'Um 9º ano cheio de experiências legais, como a viagem para a feira Ciências para Todos no Semiárido Potiguar. Teve medo de não conseguir a vaga no Exame de Seleção, mas ser aprovada foi uma das melhores sensações da vida.' },
     { id: 'ingrid', school: 'gerson', name: 'Ingrid Beatriz Gomes Dantas', schoolName: 'Escola Estadual Gerson Lopes',
       meta: 'Técnico em Informática • turma 2023–2026', img: F_I + 'ingridformatura.jpeg',
-      origin: 'Veio da Escola Gerson Lopes ',
+      origin: 'Veio da Escola Gerson Lopes',
       story: 'Desde os 8 anos, ela já carregava a paixão pelo IF e a certeza de que a educação seria o caminho para vencer e fazer valer cada esforço das mulheres que a criaram. No 9º ano, dividindo a sala com Nicolly, esse objetivo se tornou ainda mais vivo. Mesmo achando que o sonho parecia "grande demais" para sua realidade, a aprovação veio para surpreendê-la. A vida provou que nenhum obstáculo é invencível e, pela primeira vez, ela descobriu a força de ser capaz de caminhar e vencer sozinha.' }
   ],
 
@@ -39,8 +39,8 @@ const MEMORIAL_DATA = {
   gallery: [
 
     // 2023
-    { year: '2023', members: ['nicolly'], img: 'img/nicollyintercalouros.jpeg', title: 'Nicolly vendo jogos do intercalouros', desc: 'Registro expontaneos de Moura divando.' },
-    { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/registroturma2023.jpeg', title: 'turma de Imfrmática 2023', desc: 'Registro de um dia de aula em 2023.' },
+    { year: '2023', members: ['nicolly'], img: 'img/nicollyintercalouros.jpeg', title: 'Nicolly vendo jogos do Intercalouros', desc: 'Registro espontâneo, com a Moura divando.' },
+    { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/registroturma2023.jpeg', title: 'Turma de Informática 2023', desc: 'Registro de um dia de aula em 2023.' },
     { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/intercalouros2023.jpeg', title: 'Intercalouros Informática 2023 • 1º lugar', desc: 'Conquista coletiva de toda a sala nos Intercalouros de 2023.' },
     { year: '2023', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/arquibancadaintercalouros.jpeg', title: 'Arquibancada nos Intercalouros', desc: 'Torcida e união da turma na quadra em 2023.' },
     { year: '2023', members: ['rafaella', 'nicolly'], img: 'img/rafaellaeniicollysemadec.jpeg', title: 'SEMADEC no IFRN', desc: 'Rafaella e Nicolly assistindo aos jogos da SEMADEC no IFRN 2023.' },
@@ -59,11 +59,11 @@ const MEMORIAL_DATA = {
     { year: '2024', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/turmacomchicoprofessoramado.jpeg', title: 'Turma com o professor Chico', desc: 'Registro especial com o querido professor Chico.' },
 
     // 2025
-    { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/reuniaopreparacaofeisa.jpeg', title: ', Runião de preparação para a º ano', desc: 'A turma reunida e amadurecida no terceiro ano do curso.' },
+    { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/reuniaopreparacaofeisa.jpeg', title: 'Reunião de preparação para a FEISA', desc: 'A turma reunida, organizando os detalhes finais da feira.' },
     { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/turma2025.jpeg', title: 'Turma 2025 • 3º ano', desc: 'A turma reunida e amadurecida no terceiro ano do curso.' },
     { year: '2025', members: ['rafaella'], img: F_R + 'monhitoriaformatura2025.jpeg', title: 'Monitoria em 2025', desc: 'Registro de Rafaella na monitoria.' },
-    { year: '2025', members: ['ingrid', 'rafaella'], img: F_R + 'ingridrafaelaclarissameninasnasteam.jpeg', title: 'Meninas na STEAM', desc: 'Ingrid, Rafaella, Clarissa RoboCup2026 divas de STEAM.' },
-    { year: '2025', members: ['rafaella', 'ingrid'], img: F_R + 'rafaellaeingridfechandomuito.jpeg', title: 'Rafaella e Ingrid', desc: 'gotica açucarada.' },
+    { year: '2025', members: ['ingrid', 'rafaella'], img: F_R + 'ingridrafaelaclarissameninasnasteam.jpeg', title: 'Meninas na STEAM', desc: 'Ingrid, Rafaella e Clarissa (RoboCup 2026), divas de STEAM.' },
+    { year: '2025', members: ['rafaella', 'ingrid'], img: F_R + 'rafaellaeingridfechandomuito.jpeg', title: 'Rafaella e Ingrid', desc: 'Gótica açucarada.' },
     { year: '2025', members: ['rafaella', 'paula', 'nicolly'], img: F_R + 'rafaellamouraefagtrailerjeffersonoresteiaproducao.jpeg', title: 'Rafaella, Paula e Nicolly', desc: 'Bastidores do melhor trailer do mundo.' },
     { year: '2025', members: ['paula'], img: F_P + 'moura2025.JPG', title: 'Paula Nicolly em 2025', desc: 'Registro de Paula Nicolly (Moura) no terceiro ano.' },
     { year: '2025', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: 'img/boloturma2025.jpeg', title: 'Bolo da turma (2025)', desc: 'Comemoração com bolo e muitas risadas entre colegas.' },
@@ -72,7 +72,7 @@ const MEMORIAL_DATA = {
     { year: '2025', members: ['nicolly'], img: F_N + 'fagedrika.JPG', title: 'Nicolly Fagundes e Edrika', desc: 'Registro de amizade em 2025.' },
     { year: '2025', members: ['nicolly'], img: F_N + 'fagehayline.JPG', title: 'Nicolly Fagundes e Hayline', desc: 'Lembrança especial com Hayline.' },
     { year: '2025', members: ['nicolly', 'rafaella'], img: 'img/fagerafaella.JPG', title: 'Nicolly Fagundes e Rafaella', desc: 'Momento especial entre as duas amigas.' },
-    { year: '2025', members: ['nicolly', 'ingrid'], img: 'img/fagingridevaldir.JPG', title: 'Nicolly, Ingrid e Valdir', desc: 'Despedida de um grande professor Terrivel.' },
+    { year: '2025', members: ['nicolly', 'ingrid'], img: 'img/fagingridevaldir.JPG', title: 'Nicolly, Ingrid e Valdir', desc: 'Despedida de um grande professor. "Vocês são terríveix!"' },
     { year: '2025', members: ['nicolly'], img: F_N + 'fagejv.JPG', title: 'Nicolly Fagundes e João Victor', desc: 'Amizade agroinfo.' },
     { year: '2025', members: ['nicolly'], img: 'img/fagenicollydupladenics.jpeg', title: 'Dupla de Nics', desc: 'Nicolly Fagundes e Nicolly em momento especial.' },
     { year: '2025', members: ['nicolly'], img: F_N + 'fagundesehudson.jpeg', title: 'Nicolly Fagundes e Hudson', desc: 'Parceria e boas lembranças da turma.' },
@@ -83,10 +83,10 @@ const MEMORIAL_DATA = {
     { year: '2026', members: ['nicolly', 'ingrid'], img: 'img/nicoolyeingrid2026rainhas.JPG', title: 'Nicolly e Ingrid (2026)', desc: 'Amizade da Gerson Lopes até a formatura no IFRN.' },
     { year: '2026', members: ['rafaella', 'ingrid'], img: 'img/rafaellaingridealysson.JPG', title: 'Rafaella, Ingrid e Prof. Alysson', desc: 'Registro especial com o professor que as chamava de "engenheiras".' },
     { year: '2026', members: ['nicolly'], img: 'img/fagnicollyeodette.jpeg', title: 'Nicolly e Odette', desc: 'Mais uma lembrança especial com Odette.' },
-    { year: '2026', members: ['nicolly', 'ingrid'], img: F_N + 'antigoscolegasgerson.JPG', title: 'Diretamente do Gerson Lopes (2022)', desc: 'Cresce junto ao lado de vocês nunca perde a graça.' },
+    { year: '2026', members: ['nicolly', 'ingrid'], img: F_N + 'antigoscolegasgerson.JPG', title: 'Diretamente do Gerson Lopes (2022)', desc: 'Crescer junto ao lado de vocês nunca perde a graça.' },
     { year: '2026', members: ['ingrid'], img: F_I + 'ingridejoaovictor.jpeg', title: 'Ingrid e Banana', desc: 'Menos que nada é impossível!!' },
     { year: '2026', members: ['nicolly', 'ingrid'], img: F_N + 'biaefag.jpg', title: 'Bia e Nicolly Fagundes', desc: 'Sorrir é bom, mas ao seu lado é muito melhor.' },
-    { year: '2026', members: ['ingrid'], img: F_I + 'ingridekarine.jpeg', title: 'Ingrid e Karine', desc: 'E eu lá quero saber de filho de Angélica.' },
+    { year: '2026', members: ['ingrid'], img: F_I + 'ingridekarine.jpeg', title: 'Ingrid e Karine', desc: 'Vou ligar pra minha amiga, aí que saudade dela.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/equipeobrestadual.jpeg', title: 'Equipe OBR Estadual • 1º lugar', desc: 'Ingrid, Rafaella e a equipe de robótica campeãs estaduais rumo à RoboCup em João Pessoa.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/robosobr.jpeg', title: 'Robôs da OBR', desc: 'Os robôs desenvolvidos para a Olimpíada Brasileira de Robótica.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/viajemobrequipeeorientadorsaindoparajantaringriderafaela.JPG', title: 'Viagem da OBR • Equipe e orientador', desc: 'Ingrid, Rafaella, equipe e orientador saindo para jantar durante a viagem da OBR.' },
@@ -108,7 +108,7 @@ const MEMORIAL_DATA = {
     { year: '2026', members: ['rafaella', 'paula', 'ingrid'], img: F_R + 'O.P.U.S.A.amgstriorafaellamouraeingrid.jpeg', title: 'Rafaella, Paula e Ingrid', desc: 'Sala aculá 2026.' },
     { year: '2026', members: ['rafaella', 'paula', 'nicolly', 'ingrid'], img: F_R + 'meninasdiadefotosformatura.jpeg', title: 'Dia de fotos da formatura', desc: 'Bem FORTTY.' },
     { year: '2026', members: ['rafaella'], img: F_R + 'rafaellafotoespontaneadiadefotosformatura.jpeg', title: 'Espontânea na formatura', desc: 'Foto para reviver o dia das fotos de formatura com saudade.' },
-    { year: '2026', members: ['rafaella'], img: F_R + 'rafaellafotosplaca.jpeg', title: 'Foto na placa de formatura', desc: 'Rafaella belissima.' },
+    { year: '2026', members: ['rafaella'], img: F_R + 'rafaellafotosplaca.jpeg', title: 'Foto na placa de formatura', desc: 'Rafaella belíssima.' },
     { year: '2026', members: ['rafaella'], img: F_R + 'rafaellaformatura.jpeg', title: 'Formatura • Rafaella Dias', desc: 'Encerramento do ciclo de Rafaella no IFRN Campus Apodi.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/ingriderafaellaformatura.JPG', title: 'Ingrid e Rafaella na formatura', desc: 'Mulheres eletricistas.' },
     { year: '2026', members: ['nicolly'], img: F_N + 'nicollyepadrinhoformasturafotoshomenagem.jpeg', title: 'Nicolly e padrinho na formatura', desc: 'Homenagem especial na formatura.' },
@@ -123,19 +123,15 @@ const MEMORIAL_DATA = {
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/obrestadualfimdaapresentacaocampea.jpeg', title: 'Fim da apresentação campeã na OBR', desc: 'Emoção após a apresentação que garantiu o 1º lugar estadual.' },
     { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/preparacaodaobratetardenoif.jpeg', title: 'Preparação da OBR no IF', desc: 'Ajustes finais antes da competição estadual.' },
     { year: '2026', members: ['rafaella'], img: 'img/rafaellaeroborainhanocarro.jpeg', title: 'Rafaella e o robô Rainha no carro', desc: 'Levando o robô Rainha para competir.' },
-    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/robocupeequipealicemirim.jpeg', title: 'RoboCup & equipe Alice Mirim', desc: 'Encontro e parceria na RoboCup em João Pessoa.' },
-  ],
-
-  videos: [
-    { src: 'img/M4H02776.MP4', poster: 'img/turma2025.jpeg', title: 'Registro em vídeo • Nossa história no campus', desc: 'Lembrança gravada durante nossa jornada no IFRN – Campus Apodi.' }
+    { year: '2026', members: ['ingrid', 'rafaella'], img: 'img/robocupeequipealicemirim.jpeg', title: 'RoboCup & equipe Alice Mirim', desc: 'Encontro e parceria na RoboCup em João Pessoa.' }
   ],
 
   experiences: {
     professores: [
-      { meta: '2026 • Setor de Comunicação', title: 'Anna Paulinna', text: 'Marcou Nicolly com muito carinho e acolhimento — dizia que ela era "como uma filha para ela".' },
-      { meta: '2024 • Inglês (Paula Nicolly)', title: 'Profa. Sabrina Guedes', text: 'Marcou Paula em 2024 com a história inesquecível do poço: "menina Paula Nicolly foi cavar um poço?"' },
+      { meta: '2026 • Setor de Comunicação', title: 'Anna Paulinna', text: 'Marcou Nicolly com muito carinho e acolhimento — dizia que ela era "como uma filha para ela".', img: 'img/fagundeseannapaulina.jpeg', alt: 'Nicolly Fagundes e Anna Paulinna' },
+      { meta: '2024 • Inglês (Paula Nicolly)', title: 'Profa. Sabrina Guedes', text: 'Marcou Paula em 2024 com a história inesquecível do poço: "menina Paula Nicolly foi cavar um poço?"', img: 'img/turma2023.jpeg', alt: 'Turma de Informática com a professora Sabrina' },
       { meta: '2026 • Manutenção e Eletrônica', title: 'Prof. Alysson / Allyson', text: 'Recém-chegado em 2026, o professor Alysson marcou Ingrid e Rafaella ao apoiá-las na OBR e inspirá-las nas conversas sobre circuitos e motores. Quando, às vezes, as chamava de "engenheiras" e falava sobre o domínio das duas meninas, despertou nelas a ideia de que, mesmo sendo mulheres, também pertencem a essa área.', img: 'img/rafaellaingridealysson.JPG', alt: 'Rafaella, Ingrid e o professor Alysson no IFRN' },
-      { meta: 'Professor Marcante • Ingrid', title: 'Prof. Valdir', text: 'Entre o jeito sério e os bordões brincalhões como "vocês são terríveix" e "dúvidas? só dívidas", o professor Valdir marcou Ingrid por sua sinceridade. Justamente quando ela se sentia perdida e incapaz, ele disse, sem saber o impacto que causaria, que ela era maior do que pensava.', img: 'img/fagingridevaldir.JPG', alt: 'Nicolly Fagundes, Ingrid Beatriz e o professor Valdipuscam,oço?"' }
+      { meta: 'Professor Marcante • Ingrid', title: 'Prof. Valdir', text: 'Entre o jeito sério e os bordões brincalhões como "vocês são terríveix" e "dúvidas? só dívidas", o professor Valdir marcou Ingrid por sua sinceridade. Justamente quando ela se sentia perdida e incapaz, ele disse, sem saber o impacto que causaria, que ela era maior do que pensava.', img: 'img/fagingridevaldir.JPG', alt: 'Nicolly Fagundes, Ingrid Beatriz e o professor Valdir' }
     ],
     eventos: [
       { meta: '2023 & 2024 • Conquista de Toda a Sala', title: 'Intercalouros (2023) & FEISA Informática (2024)', text: '1º lugar coletivo da turma de Informática nas duas competições, além das edições da ONHB (2023–2024) e Halloween de Sabrina (2023).' },
@@ -167,7 +163,7 @@ const MEMORIAL_DATA = {
     { id: 'd1', author: 'Rafaella Dias', role: 'Colégio Nossa Sra. da Conceição', signature: 'rafaella', message: 'O IFRN é um universo à parte; sou feliz por conhecer um pouco dele, descobrindo minhas paixões através dele. Mas, para além disso, as experiências individuais e coletivas que acumulamos são o que de mais precioso podemos levar desses 4 anos, que parecem muito e passam tão rápido. Hoje, tenho a certeza de que sou uma pessoa muito melhor e maior do que aquela garotinha que entrou aqui.' },
     { id: 'd2', author: 'Paula Nicolly', role: 'Escola Lindaura Silva', signature: 'paula', message: 'Nesses quatro anos em que estive no IFRN, pude perceber o quanto nosso esforço vale a pena. Aprendi que uma simples nota não define quem somos e que nunca devemos julgar as pessoas, mas sim procurar entender o lado de cada uma. Acima de tudo, aprendi que cada pessoa tem seu próprio tempo e suas próprias dificuldades.' },
     { id: 'd3', author: 'Nicolly Eduarda Fagundes', role: 'Escola Gerson Lopes', signature: 'nicolly', message: 'O IFRN foi muito mais do que uma instituição, foi um lugar que me transformou por completo. Entrei aqui ainda menina e saio uma mulher, com uma visão de mundo completamente diferente. Aprendi muito mais do que conteúdos acadêmicos: aprendi sobre a vida, sobre pessoas, sobre responsabilidades e, principalmente, sobre mim mesma. Hoje, levo comigo uma bagagem de experiências e aprendizados que vão muito além da sala de aula e que farão parte de quem sou daqui para frente.' },
-    { id: 'd4', author: 'Ingrid Beatriz Gomes Dantas', role: 'Escola Gerson Lopes', signature: 'ingrid', message: 'Nessa trajetória pelo IF, foram 4 anos de intenso crescimento. Aqui dentro, o tempo funciona diferente: 1 ano parece durar 10, e o quanto eu amadureci como pessoa nessa instituição vai deixar marcas para toda a minha vida. A responsabilidade de ir além da sala de aula e da carga horária para buscar o meu espaço, além de correr pelos corredores na agitação de um projeto ou de uma olimpíada, vai me deixar saudades gigantes. No IF, descobri que estudar é muito mais do que fazer uma prova — às vezes, aprender acontece ao sentar no chão de um laboratório e passar horas conversando sobre circuitos e experiências profissionais.\n\nVou sentir falta de cada amigo, de cada contraturno, de cada cuscuz no Cactus, de perguntar "você tem almoço? divide comigo?", de gritar "Fagner, espera!" e até de fugir da COAPAC por ter vindo sem farda. Vou sentir saudade de cada professor com um currículo de encher os olhos, que inspira só de existir; de cada "bom dia" de Helena, capaz de animar qualquer dia difícil; e de cada evento — Semana de Leitura, Consciência Negra —, dos filmes no auditório e das discussões sobre os homenageados e os nomes de placa.\n\nDe repente, você chega ao 4º ano, mas parece que foi ontem que pisou na quadra pela primeira vez ou encarou o primeiro contraturno. Hoje, olhando para trás, vejo quem me tornei: alguém com projetos, medalhas e até o nome nos créditos de um artigo. Como assim o tempo passou? Ainda estamos no 1º ano, né? Tudo isso deve ser só um sonho, e amanhã ainda tenho aula de Albenes.' }
+    { id: 'd4', author: 'Ingrid Beatriz Gomes Dantas', role: 'Escola Gerson Lopes', signature: 'ingrid', message: 'Vou sentir falta de cada amigo, de cada contraturno, de cada cuscuz no Cactus, de perguntar "você tem almoço? divide comigo?", de gritar "Fagner, espera!" e até de fugir da COAPAC por ter vindo sem farda. Vou sentir saudade de cada professor com um currículo de encher os olhos, que inspira só de existir; de cada "bom dia" de Helena, capaz de animar qualquer dia difícil; e de cada evento — Semana de Leitura, Consciência Negra —, dos filmes no auditório e das discussões sobre os homenageados e os nomes de placa.\n\nDe repente, você chega ao 4º ano, mas parece que foi ontem que pisou na quadra pela primeira vez ou encarou o primeiro contraturno. Hoje, olhando para trás, vejo quem me tornei: alguém com projetos, medalhas e até o nome nos créditos de um artigo. Como assim o tempo passou? Ainda estamos no 1º ano, né? Tudo isso deve ser só um sonho, e amanhã ainda tenho aula de Albenes.' }
   ],
 
   letter: 'Em 2022 éramos quatro estudantes em três escolas — Rafaella no Colégio Nossa Senhora da Conceição, Paula na Escola Lindaura Silva, e Ingrid e Nicolly na mesma sala da Escola Gerson Lopes — sonhando com o Campus Apodi.\n\nEntre 2023 e 2026 vencemos medos, conquistamos Intercalouros e FEISA Informática com toda a sala, vibramos na MOBFOG, FACUC, Mulheres Mil, Include (na ECOP em Pau dos Ferros), Computação nas Escolas, estágio com robótica na Escola Lindaura Silva, NEABI, SECITEX, Leiturize-se, ONHB e chegamos da OBR em Natal até a etapa nacional / RoboCup em João Pessoa.\n\nAgradecemos a cada servidor e professor — em especial ao professor Alysson/Allyson (que chamava Ingrid e Rafaella de "engenheira") e a Anna Paulinna.\n\nEDITE: finalize aqui com as frases de despedida de Rafaella, Paula e Ingrid.',
@@ -190,19 +186,22 @@ const PLACEHOLDER = 'data:image/svg+xml;utf8,' + encodeURIComponent(
   "<svg xmlns='http://www.w3.org/2000/svg' width='600' height='450'><defs><pattern id='p' width='28' height='28' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='14' height='28' fill='#A9D9E8'/><rect x='14' width='14' height='28' fill='#fff'/></pattern></defs><rect width='600' height='450' fill='url(#p)'/><text x='300' y='230' text-anchor='middle' font-family='sans-serif' font-size='28' fill='#1D1A24'>foto aqui</text></svg>");
 document.addEventListener('error', (e) => {
   const img = e.target;
-  if (img.tagName === 'IMG' && !img.classList.contains('ba-slider__img') && !img.classList.contains('photo-slot__frame') && !img.classList.contains('tv__frame') && !img.classList.contains('selo') && !img.dataset.fallback) {
+  if (img.tagName === 'IMG' && !img.classList.contains('ba-slider__img') && !img.classList.contains('photo-slot__frame') && !img.classList.contains('selo') && !img.dataset.fallback) {
     img.dataset.fallback = '1';
     img.src = PLACEHOLDER;
   }
 }, true);
 
+/* Lightbox compartilhado (galeria e vivências). Definido em initLightbox. */
+let openLightbox = () => {};
+
 document.addEventListener('DOMContentLoaded', () => {
-  initNav(); initProgress(); initAudio(); initMembers(); initCarousel(); initCounters();
-  initGallery(); initVideos(); initBeforeAfter(); initExperiences(); initTrips();
+  initNav(); initProgress(); initLightbox(); initMembers(); initCarousel(); initCounters();
+  initGallery(); initBeforeAfter(); initExperiences(); initTrips();
   initTestimonials(); initLetter(); initDreams(); initReveal(); initBackToTop();
 });
 
-/* ---------- navegação, progresso, áudio ---------- */
+/* ---------- navegação e progresso ---------- */
 function initNav() {
   const toggle = $('#nav-toggle');
   const nav = $('#primary-nav');
@@ -237,27 +236,54 @@ function initProgress() {
   update();
 }
 
-function initAudio() {
-  const btn = $('#audio-toggle');
-  const audio = $('#bg-audio');
-  if (!btn || !audio) return;
-  audio.muted = true;
-  const syncUI = (playing) => {
-    btn.setAttribute('aria-pressed', String(playing));
-    btn.classList.toggle('is-playing', playing);
-    $('.audio-btn__icon', btn).textContent = playing ? '🔊' : '🔇';
+/* ---------- Lightbox ---------- */
+function initLightbox() {
+  const box = $('#lightbox');
+  const img = $('#lightbox-img');
+  const cap = $('#lightbox-caption');
+  const prev = $('#lightbox-prev');
+  const next = $('#lightbox-next');
+  const close = $('#lightbox-close');
+  let items = [];
+  let current = 0;
+  let lastFocus = null;
+
+  const show = (i) => {
+    current = (i + items.length) % items.length;
+    const g = items[current];
+    img.src = g.img;
+    img.alt = g.alt || g.title;
+    cap.textContent = g.caption || `${g.title} • ${g.year}`;
   };
-  btn.addEventListener('click', () => {
-    if (btn.getAttribute('aria-pressed') === 'true') {
-      audio.pause(); audio.muted = true; syncUI(false);
-    } else {
-      audio.muted = false; audio.volume = 0.65;
-      audio.play().then(() => syncUI(true)).catch(() => {
-        audio.muted = true;
-        btn.title = 'Não foi possível reproduzir audio/trilha.mp4';
-        syncUI(false);
-      });
-    }
+
+  const closeBox = () => {
+    box.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  };
+
+  openLightbox = (list, index = 0) => {
+    if (!list.length) return;
+    items = list;
+    lastFocus = document.activeElement;
+    const many = items.length > 1;
+    prev.hidden = !many;
+    next.hidden = !many;
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    show(index);
+    close.focus();
+  };
+
+  close.addEventListener('click', closeBox);
+  $('[data-lightbox-close]').addEventListener('click', closeBox);
+  prev.addEventListener('click', () => show(current - 1));
+  next.addEventListener('click', () => show(current + 1));
+  document.addEventListener('keydown', (e) => {
+    if (box.hidden) return;
+    if (e.key === 'Escape') closeBox();
+    if (items.length > 1 && e.key === 'ArrowLeft') show(current - 1);
+    if (items.length > 1 && e.key === 'ArrowRight') show(current + 1);
   });
 }
 
@@ -340,7 +366,7 @@ function initCounters() {
   $$('.stat-card__number').forEach((n) => io.observe(n));
 }
 
-/* ---------- Galeria + lightbox ---------- */
+/* ---------- Galeria ---------- */
 function initGallery() {
   const grid = $('#gallery-grid');
   let year = 'todos';
@@ -361,7 +387,7 @@ function initGallery() {
           <div class="gallery-card__caption"><strong>${esc(g.title)}</strong><span>${esc(g.desc)}</span></div>
         </button>
       </article>`).join('');
-    $$('.gallery-card__trigger', grid).forEach((b) => b.addEventListener('click', () => openBox(Number(b.dataset.i))));
+    $$('.gallery-card__trigger', grid).forEach((b) => b.addEventListener('click', () => openLightbox(visible, Number(b.dataset.i))));
   };
 
   const setGroup = (selector, attr, setter) => {
@@ -373,42 +399,7 @@ function initGallery() {
   };
   setGroup('[data-filter-year]', 'filterYear', (v) => { year = v; });
   setGroup('[data-filter-member]', 'filterMember', (v) => { member = v; });
-
-  const box = $('#lightbox');
-  let current = 0;
-  let lastFocus = null;
-  const showBox = (i) => {
-    current = (i + visible.length) % visible.length;
-    const g = visible[current];
-    $('#lightbox-img').src = g.img;
-    $('#lightbox-img').alt = g.title;
-    $('#lightbox-caption').textContent = `${g.title} • ${g.year}`;
-  };
-  function openBox(i) { lastFocus = document.activeElement; box.hidden = false; showBox(i); $('#lightbox-close').focus(); }
-  const closeBox = () => { box.hidden = true; if (lastFocus) lastFocus.focus(); };
-  $('#lightbox-close').addEventListener('click', closeBox);
-  $('[data-lightbox-close]').addEventListener('click', closeBox);
-  $('#lightbox-prev').addEventListener('click', () => showBox(current - 1));
-  $('#lightbox-next').addEventListener('click', () => showBox(current + 1));
-  document.addEventListener('keydown', (e) => {
-    if (box.hidden) return;
-    if (e.key === 'Escape') closeBox();
-    if (e.key === 'ArrowLeft') showBox(current - 1);
-    if (e.key === 'ArrowRight') showBox(current + 1);
-  });
   render();
-}
-
-/* ---------- Vídeos (dentro da TV) ---------- */
-function initVideos() {
-  $('#videos-grid').innerHTML = MEMORIAL_DATA.videos.map((v) => `
-    <article class="video-card">
-      <div class="tv">
-        <video controls preload="metadata" ${v.poster ? `poster="${esc(v.poster)}"` : ''} src="${esc(v.src)}"></video>
-        <img class="tv__frame" src="img/tv.jfif" alt="" aria-hidden="true">
-      </div>
-      <div class="video-card__body"><h4>${esc(v.title)}</h4><p>${esc(v.desc)}</p></div>
-    </article>`).join('');
 }
 
 /* ---------- Antes / depois ---------- */
@@ -432,7 +423,7 @@ function initExperiences() {
         <span class="exp-card__meta">${esc(c.meta)}</span>
         <h3>${esc(c.title)}</h3>
         <p>${esc(c.text)}</p>
-        ${c.img ? `<button type="button" class="exp-card__photo-btn" data-exp-idx="${idx}" aria-label="Ampliar foto com ${esc(c.title)}">
+        ${c.img ? `<button type="button" class="exp-card__photo-btn" data-exp-idx="${idx}" aria-label="Ampliar foto de ${esc(c.title)}">
           <img src="${esc(c.img)}" alt="${esc(c.alt || c.title)}" loading="lazy">
           <span class="exp-card__photo-hint">Clique para ampliar foto 🔍</span>
         </button>` : ''}
@@ -440,13 +431,8 @@ function initExperiences() {
     $$('.exp-card__photo-btn', grid).forEach((btn) => {
       btn.addEventListener('click', () => {
         const item = items[Number(btn.dataset.expIdx)];
-        const box = $('#lightbox');
-        if (!item || !box) return;
-        $('#lightbox-img').src = item.img;
-        $('#lightbox-img').alt = item.alt || item.title;
-        $('#lightbox-caption').textContent = `${item.title} • ${item.meta}`;
-        box.hidden = false;
-        $('#lightbox-close')?.focus();
+        if (!item) return;
+        openLightbox([{ img: item.img, title: item.title, alt: item.alt, caption: `${item.title} • ${item.meta}` }], 0);
       });
     });
     tabs.forEach((t) => { const on = t.dataset.exp === key; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', String(on)); });
@@ -496,8 +482,10 @@ function initTestimonials() {
   const SUPABASE_KEY = 'sb_publishable_DceWZAWpLBO60K6uDEO6EA_hnf_mFSW';
   const API = SUPABASE_URL + '/rest/v1/depoimentos';
   const headers = { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' };
+  const LONG = 480; // acima disso o texto fica recolhido com botão "Ler tudo"
 
   const grid = $('#testimonials-grid');
+  const communityGrid = $('#testimonials-community-grid');
   const form = $('#testimonial-form');
   const feedback = $('#form-feedback');
   let remote = [];
@@ -522,19 +510,37 @@ function initTestimonials() {
     reader.readAsDataURL(file);
   });
 
-  const render = () => {
-    grid.innerHTML = [...MEMORIAL_DATA.testimonials, ...remote].map((t) => `
-      <article class="testimonial-card" data-signature="${esc(t.signature)}">
+  const cardHTML = (t) => {
+    const long = String(t.message).length > LONG;
+    return `
+      <article class="testimonial-card" data-signature="${esc(t.signature || 'ifrn')}">
         <div class="testimonial-card__header">
           <div class="testimonial-card__author">
             <span class="testimonial-card__avatar" aria-hidden="true">${esc(t.author.charAt(0).toUpperCase())}</span>
             <div><strong>${esc(t.author)}</strong>${t.role ? `<span>${esc(t.role)}</span>` : ''}</div>
           </div>
         </div>
-        <p class="testimonial-card__quote">${esc(t.message)}</p>
+        <p class="testimonial-card__quote${long ? ' is-clamped' : ''}">${esc(t.message)}</p>
+        ${long ? '<button type="button" class="testimonial-card__more" aria-expanded="false">Ler tudo ↓</button>' : ''}
         ${t.photo_url ? `<img class="testimonial-card__photo" src="${esc(t.photo_url)}" alt="Foto anexada por ${esc(t.author)}" loading="lazy">` : ''}
-      </article>`).join('');
+      </article>`;
   };
+
+  const render = () => {
+    grid.innerHTML = MEMORIAL_DATA.testimonials.map(cardHTML).join('');
+    communityGrid.innerHTML = remote.length
+      ? remote.map(cardHTML).join('')
+      : '<p class="gallery-empty">Ainda não há recados da turma. Seja o primeiro a deixar o seu!</p>';
+  };
+
+  [grid, communityGrid].forEach((g) => g.addEventListener('click', (e) => {
+    const btn = e.target.closest('.testimonial-card__more');
+    if (!btn) return;
+    const quote = btn.previousElementSibling;
+    const open = quote.classList.toggle('is-clamped') === false;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'Ler menos ↑' : 'Ler tudo ↓';
+  }));
 
   const load = async () => {
     try {
@@ -554,7 +560,7 @@ function initTestimonials() {
     if (!author || !message) { feedback.textContent = 'Preencha seu nome e o depoimento.'; return; }
     const sig = form.signature.value;
     const m = memberById(sig);
-    const file = form.photo?.files?.[0];
+    const file = form.photo && form.photo.files ? form.photo.files[0] : null;
     const btn = form.querySelector('button[type="submit"]');
     btn.disabled = true;
     feedback.textContent = 'Enviando...';
@@ -616,11 +622,11 @@ function initDreams() {
     <article class="dream-card" data-signature="${esc(d.signature)}"><h4>${esc(d.title)}</h4><p>${esc(d.text)}</p></article>`).join('');
 }
 
-/* ---------- Revelar ao rolar e voltar ao topo ---------- */
+/* ---------- Revelar ao rolar (inclui a convergência) e voltar ao topo ---------- */
 function initReveal() {
   const io = new IntersectionObserver((entries) => {
     entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
-  }, { threshold: 0.15 });
+  }, { threshold: 0.2 });
   $$('.reveal-on-scroll, #convergence-visual').forEach((el) => io.observe(el));
 }
 

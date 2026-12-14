@@ -2,14 +2,16 @@
    scrapbook.js: detalhes interativos do Memorial
    Carregado depois do script.js. Tudo fica dentro de uma função isolada
    para não conflitar com as variáveis do script.js.
+   Os estilos do player, quiz e confete ficam em css/extras.css.
    ========================================================================== */
 (() => {
   'use strict';
 
-  /* Estilos do player, quiz, confete etc. embutidos: não dependem do extras.css */
+  /* Estilos do player, quiz, confete etc. embutidos: funcionam mesmo se o css/extras.css não carregar */
   const EXTRA_CSS = `/* ==========================================================================
-   extras.css: player da trilha, confete, efeito 3D, foto surpresa e quiz
-   Carregar DEPOIS do tema-pastel.css
+   extras.css: player da trilha, confete, efeito 3D, foto surpresa, quiz,
+   mural de depoimentos e retoques visuais
+   Carregar DEPOIS do tema-pastel.css  (arquivo: css/extras.css)
    ========================================================================== */
 
 /* ---------- Player da trilha ---------- */
@@ -225,6 +227,22 @@
   text-align: center;
 }
 
+.quiz-progress {
+  height: 10px;
+  margin: -0.4rem 0 1.1rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-white);
+  overflow: hidden;
+}
+
+.quiz-progress span {
+  display: block;
+  height: 100%;
+  background: var(--laranja);
+  transition: width 0.4s ease;
+}
+
 .quiz-step {
   margin: 0 0 0.4rem;
   font-family: var(--font-type);
@@ -275,9 +293,113 @@
   .quiz-options { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* ---------- Mural de depoimentos ---------- */
+.testimonial-card__quote.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.testimonial-card__more {
+  align-self: flex-start;
+  padding: 0.3rem 0.85rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.testimonial-card__more:hover {
+  background: var(--manteiga);
+}
+
+/* Cartões do mural com a mesma altura dentro de cada linha */
+.testimonials-grid {
+  align-items: start;
+}
+
+/* Cartão "IFRN / comunidade" (sem integrante) usa o verde de destaque */
+.testimonial-card[data-signature="ifrn"] {
+  border-left-color: var(--limao);
+  border-top: 5px solid var(--limao);
+}
+
+.testimonial-card[data-signature="ifrn"] .testimonial-card__avatar {
+  background-color: var(--limao);
+  color: var(--tinta);
+}
+
+/* ---------- Retoques visuais ---------- */
+
+/* Subtítulos de bloco ganham um marca-texto */
+.subsection-title {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0 0.4rem;
+  background: linear-gradient(transparent 62%, var(--manteiga) 62%);
+}
+
+/* Cartões de vivências com cores de topo alternadas */
+.exp-card {
+  border-top: 6px solid var(--rosa);
+}
+
+.exp-card:nth-child(4n + 2) { border-top-color: var(--azul); }
+.exp-card:nth-child(4n + 3) { border-top-color: var(--limao); }
+.exp-card:nth-child(4n + 4) { border-top-color: var(--lavanda); }
+
+/* Fotos da galeria ampliam de leve ao passar o mouse */
+.gallery-card__img-wrap img {
+  transition: transform 0.35s ease;
+}
+
+.gallery-card:hover .gallery-card__img-wrap img {
+  transform: scale(1.04);
+}
+
+/* Botões de navegação do lightbox */
+.lightbox__nav[hidden] { display: none; }
+
+.lightbox__close:hover,
+.lightbox__nav:hover {
+  background: var(--manteiga);
+}
+
+/* Cartões de sonhos e estatísticas mais legíveis */
+.dream-card p {
+  line-height: 1.55;
+}
+
+/* Botão de voltar ao topo reage ao mouse */
+.back-to-top {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  background: var(--laranja);
+  color: var(--tinta);
+}
+
+/* Celular: player ocupa a largura útil e o quiz respira melhor */
+@media (max-width: 520px) {
+  .player__label { display: none; }
+
+  .quiz-card { padding: 1.25rem 1rem; }
+  .subsection-title { font-size: 1.25rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .player.is-playing .eq i { animation: none; height: 70%; }
   .confetti { display: none; }
+  .gallery-card:hover .gallery-card__img-wrap img { transform: none; }
 }
 `;
   if (!document.getElementById('extras-css')) {
@@ -293,18 +415,18 @@
   const qa = (s, r = document) => Array.from(r.querySelectorAll(s));
 
   document.addEventListener('DOMContentLoaded', () => {
-    initMarquee();
     initDraggables();
-    initConvergence();
     initMissingImages();
     initPlayer();
     initCursorTags();
     initTilt();
     initConfetti();
     initRandomPhoto();
-    initLightboxFix();
     initQuiz();
   });
+
+  // O letreiro precisa das fontes carregadas para medir a largura certa
+  window.addEventListener('load', initMarquee);
 
   /* ------------------------------------------------------------------
      1. Letreiro: repete os itens até o loop cobrir a tela
@@ -367,28 +489,7 @@
   }
 
   /* ------------------------------------------------------------------
-     3. Convergência: desenha as linhas quando a área aparece
-     ------------------------------------------------------------------ */
-  function initConvergence() {
-    const visual = document.getElementById('convergence-visual');
-    if (!visual) return;
-    if (!('IntersectionObserver' in window)) {
-      visual.classList.add('is-visible');
-      return;
-    }
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          visual.classList.add('is-visible');
-          observer.disconnect();
-        }
-      });
-    }, { threshold: 0.25 });
-    observer.observe(visual);
-  }
-
-  /* ------------------------------------------------------------------
-     4. Fotos que não existem no antes/depois
+     3. Fotos que não existem no antes/depois
      ------------------------------------------------------------------ */
   function initMissingImages() {
     qa('.ba-slider__img').forEach((img) => {
@@ -399,7 +500,7 @@
   }
 
   /* ------------------------------------------------------------------
-     5. TRILHA SONORA: playlist no cabeçalho
+     4. TRILHA SONORA: playlist no cabeçalho
         Coloque os arquivos na pasta audio/
      ------------------------------------------------------------------ */
   function initPlayer() {
@@ -531,17 +632,12 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
     document.addEventListener('click', (e) => { if (!host.contains(e.target)) setOpen(false); });
 
-    // Se um vídeo da galeria começar, a música pausa
-    document.addEventListener('play', (e) => {
-      if (e.target instanceof HTMLVideoElement && !audio.paused) audio.pause();
-    }, true);
-
     setTrack(0, false);
     setPlaying(false);
   }
 
   /* ------------------------------------------------------------------
-     6. Cursores colaborativos flutuando ao redor da caixa de memórias
+     5. Cursores colaborativos flutuando ao redor da caixa de memórias
      ------------------------------------------------------------------ */
   function initCursorTags() {
     const box = q('.memory-box');
@@ -565,7 +661,7 @@
   }
 
   /* ------------------------------------------------------------------
-     7. Efeito 3D nos cartões ao passar o mouse
+     6. Efeito 3D nos cartões ao passar o mouse
      ------------------------------------------------------------------ */
   function initTilt() {
     if (REDUCE || !HOVER) return;
@@ -592,7 +688,7 @@
   }
 
   /* ------------------------------------------------------------------
-     8. Confete (logo do topo e abertura da carta)
+     7. Confete (logo do topo, abertura da carta e fim do quiz)
      ------------------------------------------------------------------ */
   function burst(x, y, n = 70) {
     if (REDUCE) return;
@@ -627,7 +723,7 @@
   }
 
   /* ------------------------------------------------------------------
-     9. Botão "Foto surpresa" na galeria
+     8. Botão "Foto surpresa" na galeria
      ------------------------------------------------------------------ */
   function initRandomPhoto() {
     const controls = q('.gallery-controls');
@@ -645,27 +741,7 @@
   }
 
   /* ------------------------------------------------------------------
-     10. Correção: setas do lightbox ao abrir foto das Vivências
-         (elas navegariam pelas fotos da galeria por engano)
-     ------------------------------------------------------------------ */
-  function initLightboxFix() {
-    let singleMode = false;
-    const prev = q('#lightbox-prev');
-    const next = q('#lightbox-next');
-    const setNav = (show) => {
-      [prev, next].forEach((b) => { if (b) b.style.display = show ? '' : 'none'; });
-    };
-    document.addEventListener('click', (e) => {
-      if (e.target.closest('.exp-card__photo-btn')) { singleMode = true; setNav(false); }
-      else if (e.target.closest('.gallery-card__trigger')) { singleMode = false; setNav(true); }
-    }, true);
-    document.addEventListener('keydown', (e) => {
-      if (singleMode && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) e.stopImmediatePropagation();
-    }, true);
-  }
-
-  /* ------------------------------------------------------------------
-     11. Quiz da turma (seção criada automaticamente antes dos depoimentos)
+     9. Quiz da turma (seção criada automaticamente antes dos depoimentos)
      ------------------------------------------------------------------ */
   function initQuiz() {
     const anchor = q('#depoimentos');
@@ -677,7 +753,12 @@
       { q: 'Onde aconteceu a etapa nacional da OBR / RoboCup em 2026?', a: 'João Pessoa', wrong: ['Natal', 'Pau dos Ferros', 'Apodi'] },
       { q: 'Qual projeto de acessibilidade Rafaella apresentou na ECOP?', a: 'Include', wrong: ['Parkicare', 'Mulheres Mil', 'NUARTE'] },
       { q: 'Qual banda tem Paula como vocalista?', a: 'Meu Chapa', wrong: ['Estudados pela NASA', 'Inforró', 'Quatro Caminhos'] },
-      { q: 'Qual pesquisa de Ingrid e Karine ganhou o Prêmio FACUC em 2024?', a: 'A representação do nordestino no cinema brasileiro', wrong: ['A robótica nas escolas públicas', 'Acessibilidade no campus', 'História do forró em Apodi'] }
+      { q: 'Qual pesquisa de Ingrid e Karine ganhou o Prêmio FACUC em 2024?', a: 'A representação do nordestino no cinema brasileiro', wrong: ['A robótica nas escolas públicas', 'Acessibilidade no campus', 'História do forró em Apodi'] },
+      { q: 'Moura mandou gentilmente o professor Albenes tirar suas dúvidas sobre a apresentação de qual trabalho?', a: 'Câmara escura', wrong: ['Luneta', 'Teodolito', 'Trailer Odisseia'] },
+      { q: 'O que Sabrina perguntou a Nicolly quando ela foi ao banheiro?', a: 'Cavar um poço?', wrong: ['Foi beber água?', 'Matar aula?', 'Não perguntou nada'] },
+      { q: 'O que Nicolly levou para os meninos da lan house comerem?', a: 'Farelo de batata com sal', wrong: ['Cachorro-quente', 'Bolo', 'Lavagem'] },
+      { q: 'Quem prendeu a mochila de Eduardo com corrente de amarrar rede?', a: 'Mansuete', wrong: ['Heitor', 'Alef Daniel', 'Ranielison'] },
+      { q: 'O que Albenes queria fazer quando colaram na prova?', a: 'Uma prova artesanal', wrong: ['Dar a nota de todos', 'Colocar todo mundo na ETEP', 'Não sei'] }
     ];
 
     const sec = document.createElement('section');
@@ -689,15 +770,13 @@
         <header class="section-header">
           <span class="section-kicker">Brincadeira</span>
           <h2 id="quiz-title" class="section-title">Quiz: você conhece a nossa história?</h2>
-          <p class="section-subtitle">Seis perguntas rápidas sobre a turma. Acertando bastante, tem confete!</p>
+          <p class="section-subtitle">Onze perguntas rápidas sobre a turma. Acertando bastante, tem confete!</p>
         </header>
         <div class="quiz-card" aria-live="polite"></div>
       </div>`;
     anchor.before(sec);
 
     const card = q('.quiz-card', sec);
-    let n = 0;
-    let score = 0;
 
     const el = (tag, cls, text) => {
       const node = document.createElement(tag);
@@ -714,15 +793,27 @@
       return b;
     };
 
+    let order = shuffle(QUESTIONS); // a ordem muda a cada partida
+    let n = 0;
+    let score = 0;
+
     function renderQuestion() {
-      const item = QUESTIONS[n];
+      const item = order[n];
       card.textContent = '';
-      card.appendChild(el('p', 'quiz-step', `Pergunta ${n + 1} de ${QUESTIONS.length}`));
+
+      const bar = el('div', 'quiz-progress');
+      bar.setAttribute('aria-hidden', 'true');
+      const fill = el('span');
+      fill.style.width = `${(n / order.length) * 100}%`;
+      bar.appendChild(fill);
+      card.appendChild(bar);
+
+      card.appendChild(el('p', 'quiz-step', `Pergunta ${n + 1} de ${order.length}`));
       card.appendChild(el('h3', 'quiz-question', item.q));
 
       const opts = el('div', 'quiz-options');
       const feedback = el('p', 'quiz-feedback');
-      const nextBtn = el('button', 'btn btn--primary quiz-next', n === QUESTIONS.length - 1 ? 'Ver resultado' : 'Próxima');
+      const nextBtn = el('button', 'btn btn--primary quiz-next', n === order.length - 1 ? 'Ver resultado' : 'Próxima');
       nextBtn.type = 'button';
       nextBtn.hidden = true;
 
@@ -744,25 +835,26 @@
         opts.appendChild(b);
       });
 
-      nextBtn.addEventListener('click', () => { n += 1; if (n >= QUESTIONS.length) renderEnd(); else renderQuestion(); });
+      nextBtn.addEventListener('click', () => { n += 1; if (n >= order.length) renderEnd(); else renderQuestion(); });
       card.append(opts, feedback, nextBtn);
     }
 
     function renderEnd() {
       card.textContent = '';
-      const total = QUESTIONS.length;
+      const total = order.length;
+      const pct = score / total;
       const msg = score === total ? 'Perfeito! Você é parte da turma! 💚'
-        : score >= 4 ? 'Mandou muito bem! Você conhece a nossa história.'
-        : score >= 2 ? 'Foi bem! Que tal rever a linha do tempo?'
+        : pct >= 0.7 ? 'Mandou muito bem! Você conhece a nossa história.'
+        : pct >= 0.35 ? 'Foi bem! Que tal rever a linha do tempo?'
         : 'Hora de explorar o memorial com calma. 😄';
       card.appendChild(el('p', 'quiz-step', 'Resultado'));
       card.appendChild(el('h3', 'quiz-question', `Você acertou ${score} de ${total}`));
       card.appendChild(el('p', 'quiz-feedback', msg));
       const again = el('button', 'btn btn--primary', 'Jogar de novo');
       again.type = 'button';
-      again.addEventListener('click', () => { n = 0; score = 0; renderQuestion(); });
+      again.addEventListener('click', () => { order = shuffle(QUESTIONS); n = 0; score = 0; renderQuestion(); });
       card.appendChild(again);
-      if (score >= 4) {
+      if (pct >= 0.7) {
         const r = card.getBoundingClientRect();
         burst(r.left + r.width / 2, Math.max(120, r.top + 80), 110);
       }
